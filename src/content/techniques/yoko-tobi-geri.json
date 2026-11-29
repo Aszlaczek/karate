@@ -1,0 +1,58 @@
+{
+  "id": "yoko-tobi-geri",
+  "name": "Yoko tobi-geri",
+  "japanese": "横飛び蹴り",
+  "reading": "joko tobi-geri",
+  "category": "Kopnięcia",
+  "description": "Skoczne kopnięcie boczne.",
+  "tags": [
+    "Yoko",
+    "Tobi",
+    "Geri"
+  ],
+  "focus": "Wyskok i oś bioder",
+  "aliases": [
+    "Yoko tobi-geri",
+    "Yoko tobi geri"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "tobi-geri-yoko-f1.mp4",
+      "label": "Yoko tobi-geri — widok z przodu 1",
+      "alt": "Yoko tobi-geri: widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "tobi-geri-yoko-f2.mp4",
+      "label": "Yoko tobi-geri — widok z przodu 2",
+      "alt": "Yoko tobi-geri: widok z przodu 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Kopnięcie boczne w wyskoku.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Połącz wybicie z ustawieniem biodra do kopnięcia w bok. Przed zwiększaniem wysokości opanuj cofnięcie nogi i stabilne lądowanie."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Ustawienie do ruchu bocznego musi być gotowe w fazie kopnięcia. Zacznij od małego wyskoku i stabilnego lądowania."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Yoko",
+        "polish": "bok, w bok"
+      },
+      {
+        "term": "tobi",
+        "polish": "skok, w wyskoku"
+      },
+      {
+        "term": "geri",
+        "polish": "kopnięcie; forma keri używana w złożeniach"
+      }
+    ]
+  }
+}

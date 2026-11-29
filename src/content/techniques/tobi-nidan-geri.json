@@ -1,0 +1,58 @@
+{
+  "id": "tobi-nidan-geri",
+  "name": "Tobi nidan-geri",
+  "japanese": "飛び二段蹴り",
+  "reading": "tobi nidan-geri",
+  "category": "Kopnięcia",
+  "description": "Skoczne kopnięcie dwustopniowe (dwa kopnięcia w skoku).",
+  "tags": [
+    "Tobi",
+    "Nidan",
+    "Geri"
+  ],
+  "focus": "Wyskok i drugie kopnięcie",
+  "aliases": [
+    "Tobi nidan-geri",
+    "Tobi nidan geri"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "tobi-nidan-geri-f1.mp4",
+      "label": "Tobi nidan-geri — widok z przodu 1",
+      "alt": "Tobi nidan-geri: widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "tobi-nidan-geri-s1.mp4",
+      "label": "Tobi nidan-geri — widok z boku 1",
+      "alt": "Tobi nidan-geri: widok z boku 1. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Dwustopniowe kopnięcie w wyskoku.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Najpierw przećwicz kolejność dwóch kopnięć na małej wysokości. Zgraj zmianę nóg z kontrolowanym lądowaniem, zgodnie z wariantem pokazanym przez instruktora."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Nidan oznacza dwa etapy kopnięcia, nie numer stopnia egzaminacyjnego. Zachowaj czytelną kolejność nóg oraz kontrolę lądowania."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Tobi",
+        "polish": "skok, w wyskoku"
+      },
+      {
+        "term": "nidan",
+        "polish": "dwa poziomy lub etapy; ni — dwa, dan — stopień"
+      },
+      {
+        "term": "geri",
+        "polish": "kopnięcie; forma keri używana w złożeniach"
+      }
+    ]
+  }
+}

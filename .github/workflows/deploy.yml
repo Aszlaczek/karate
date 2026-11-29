@@ -2,7 +2,7 @@ name: CI + Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, master]
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -32,12 +32,6 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Spójność treści i plików do uploadu
-        run: npm run media:verify
-
-      - name: Audit danych
-        run: npm run audit
-
       - name: Testy jednostkowe
         run: npm test
 
@@ -54,15 +48,6 @@ jobs:
           test -f dist/index.html
           test -f dist/404.html
           test -d dist/images
-          test -d dist/data
-
-      - name: Upload raportu audytu
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: raport-audytu
-          path: RAPORT.md
-          if-no-files-found: ignore
 
       - name: Setup Pages
         if: github.event_name != 'pull_request'

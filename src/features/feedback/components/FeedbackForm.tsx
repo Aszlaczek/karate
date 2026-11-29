@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { feedbackConfig } from "@/data/learning";
+import { feedbackConfig } from "@/data";
 
 export default function FeedbackForm() {
   const [topic, setTopic] = useState(feedbackConfig.topics[0]);

@@ -26,19 +26,6 @@ export interface Level {
   groups: RequirementGroup[];
 }
 
-export interface Technique {
-  id: string;
-  name: string;
-  japanese: string;
-  reading: string;
-  category: string;
-  description: string;
-  tags: string[];
-  focus: string;
-  levels: number[];
-  aliases: string[];
-}
-
 export interface TechniqueKnowledge {
   translation: string;
   nameParts: { term: string; polish: string }[];
@@ -46,11 +33,20 @@ export interface TechniqueKnowledge {
   note?: string;
 }
 
-/** Typ materiału w galerii — rozróżnia filmy i zdjęcia w UI i w audycie. */
+/** Typ materiału w galerii — rozróżnia filmy i zdjęcia w UI. */
 export type MediaKind = "video" | "image";
 
 /** Strefa ciała rozpoznana z nazwy pliku; brak oznaczenia oznacza brak pola. */
 export type MediaZone = "jodan" | "chudan" | "gedan";
+
+/** Wpis w JSON-ie: tylko nazwa pliku i opis, bez adresów URL. */
+export interface MediaSource {
+  source: string;
+  label: string;
+  alt: string;
+  zone?: MediaZone;
+  caption?: string;
+}
 
 export interface MediaItem {
   type: MediaKind;
@@ -68,19 +64,30 @@ export interface MediaItem {
   alt?: string;
 }
 
-/** To, czego kafelki potrzebują z galerii — bez pełnych opisów i URL-i filmów. */
-export interface CardMedia {
-  thumbnail: string | null;
-  firstIsVideo: boolean;
+/** Technika w pliku źródłowym: karta, wiedza i filmy w jednym miejscu. */
+export interface TechniqueSource {
+  id: string;
+  name: string;
+  japanese: string;
+  reading: string;
+  category: string;
+  description: string;
+  tags: string[];
+  focus: string;
+  aliases: string[];
+  image?: string | null;
+  media: MediaSource[];
+  knowledge: TechniqueKnowledge;
 }
 
-/** Zawartość jednego pliku z public/data/ — pobieranego po kliknięciu kafelka. */
-export interface EntryData {
+/** Technika w aplikacji: poziomy i URL-e mediów są wyliczane przy imporcie. */
+export interface Technique extends Omit<TechniqueSource, "image" | "media"> {
+  image: string | null;
+  levels: number[];
   media: MediaItem[];
-  knowledge: TechniqueKnowledge | null;
 }
 
-export interface GlossaryEntry {
+export interface GlossaryEntrySource {
   id: string;
   term: string;
   japanese: string;
@@ -88,15 +95,26 @@ export interface GlossaryEntry {
   description: string;
   image: string | null;
   related: string[];
-  levels?: number[];
+  media?: MediaSource[];
+  knowledge?: TechniqueKnowledge;
 }
 
-export interface GlossaryCategory {
+export interface GlossaryEntry extends Omit<GlossaryEntrySource, "media" | "knowledge"> {
+  levels: number[];
+  media: MediaItem[];
+  knowledge: TechniqueKnowledge | null;
+}
+
+export interface GlossaryCategorySource {
   id: string;
   name: string;
   description: string;
-  entries: GlossaryEntry[];
+  entries: GlossaryEntrySource[];
   sources?: ContentSource[];
+}
+
+export interface GlossaryCategory extends Omit<GlossaryCategorySource, "entries"> {
+  entries: GlossaryEntry[];
 }
 
 export interface DojoKunEntry {

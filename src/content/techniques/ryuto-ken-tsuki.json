@@ -1,0 +1,114 @@
+{
+  "id": "ryuto-ken-tsuki",
+  "name": "Ryūtō-ken tsuki",
+  "japanese": "竜頭拳突き",
+  "reading": "rjuto-ken cuki",
+  "category": "Uderzenia",
+  "description": "Uderzenie „głową smoka” — pięścią z wysuniętym kłykciem kciuka lub palca (jōdan, chūdan).",
+  "tags": [
+    "Ryūtō-ken",
+    "Tsuki"
+  ],
+  "focus": "Punktowy kontakt kłykcia",
+  "aliases": [
+    "Ryūtō-ken tsuki",
+    "Ryuto-ken tsuki",
+    "Ryuto ken tsuki"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "ryuto-ken-tsuki-chudan-f1.mp4",
+      "label": "Ryūtō-ken tsuki — widok z przodu 1",
+      "alt": "Ryūtō-ken tsuki: widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-chudan-f1a.mp4",
+      "label": "Ryūtō-ken tsuki — widok z przodu 1a",
+      "alt": "Ryūtō-ken tsuki: widok z przodu 1a. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-chudan-f2-.mp4",
+      "label": "Ryūtō-ken tsuki — ujęcie",
+      "alt": "Ryūtō-ken tsuki: ujęcie. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-jodan-f1.mp4",
+      "label": "Ryūtō-ken tsuki — widok z przodu 1",
+      "alt": "Ryūtō-ken tsuki: widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-jodan-f2.mp4",
+      "label": "Ryūtō-ken tsuki — widok z przodu 2",
+      "alt": "Ryūtō-ken tsuki: widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-jodan-f2a.mp4",
+      "label": "Ryūtō-ken tsuki — widok z przodu 2a",
+      "alt": "Ryūtō-ken tsuki: widok z przodu 2a. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-chudan-s1.mp4",
+      "label": "Ryūtō-ken tsuki — widok z boku 1",
+      "alt": "Ryūtō-ken tsuki: widok z boku 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-chudan-s2.mp4",
+      "label": "Ryūtō-ken tsuki — widok z boku 2",
+      "alt": "Ryūtō-ken tsuki: widok z boku 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-jodan-s1.mp4",
+      "label": "Ryūtō-ken tsuki — widok z boku 1",
+      "alt": "Ryūtō-ken tsuki: widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-jodan-s1a.mp4",
+      "label": "Ryūtō-ken tsuki — widok z boku 1a",
+      "alt": "Ryūtō-ken tsuki: widok z boku 1a. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "ryuto-ken-tsuki-jodan-s2.mp4",
+      "label": "Ryūtō-ken tsuki — widok z boku 2",
+      "alt": "Ryūtō-ken tsuki: widok z boku 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie pięścią określaną jako głowa smoka.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Ta nazwa identyfikuje szczególne uformowanie pięści. Dokładne ustawienie palców wymaga demonstracji instruktora; nie wyprowadzaj go wyłącznie z dosłownego tłumaczenia."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Nie utożsamiaj nazwy głowy smoka z dowolną pięścią o wystającym palcu. Ułożenie powinno być zgodne z wariantem pokazywanym w dojo."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Ryūtō",
+        "polish": "głowa smoka; ryū — smok, tō — głowa"
+      },
+      {
+        "term": "ken",
+        "polish": "pięść"
+      },
+      {
+        "term": "tsuki",
+        "polish": "pchnięcie, proste uderzenie (także zapisywane zuki)"
+      }
+    ]
+  }
+}

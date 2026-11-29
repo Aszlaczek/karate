@@ -1,0 +1,64 @@
+{
+  "id": "nihon-nukite",
+  "name": "Nihon nukite",
+  "japanese": "二本貫手",
+  "reading": "nihon nukite",
+  "category": "Uderzenia",
+  "description": "Dźgnięcie dwoma palcami (wskazującym i środkowym) w oczy — „Me tsuki”. Uderzenie na wprost.",
+  "tags": [
+    "Nukite",
+    "Nihon",
+    "Me tsuki"
+  ],
+  "focus": "Prostota toru i napięcie palców",
+  "aliases": [
+    "Nihon nukite",
+    "Nihon nukite (Me tsuki)"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "nihon-nukite-f1.mp4",
+      "label": "Nihon nukite — widok z przodu 1",
+      "alt": "Nihon nukite: widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "nihon-nukite-f2.mp4",
+      "label": "Nihon nukite — widok z przodu 2",
+      "alt": "Nihon nukite: widok z przodu 2. Nagranie z dojo."
+    },
+    {
+      "source": "nihon-nukite-s1.mp4",
+      "label": "Nihon nukite — widok z boku 1",
+      "alt": "Nihon nukite: widok z boku 1. Nagranie z dojo."
+    },
+    {
+      "source": "nihon-nukite-s2.mp4",
+      "label": "Nihon nukite — widok z boku 2",
+      "alt": "Nihon nukite: widok z boku 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie końcami dwóch palców — dwupalczastą ręką-włócznią.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Rozpoznaj układ palca wskazującego i środkowego. Ćwicz ułożenie i tor bez kontaktu z partnerem; nie obciążaj końców palców uderzaniem w twardy cel."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Dwa palce pozostają uporządkowaną powierzchnią, a nie luźnym rozstawem. Technikę poznawaj bez kontaktu w oczy i bez prób siły na palcach."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Nihon",
+        "polish": "dwa; ni — dwa, hon — liczebnik dla podłużnych przedmiotów (tu palców)"
+      },
+      {
+        "term": "nukite",
+        "polish": "ręka-włócznia; uderzenie końcami wyprostowanych palców"
+      }
+    ]
+  }
+}

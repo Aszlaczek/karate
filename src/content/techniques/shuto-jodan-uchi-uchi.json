@@ -1,0 +1,77 @@
+{
+  "id": "shuto-jodan-uchi-uchi",
+  "name": "Shūto jōdan uchi-uchi",
+  "japanese": "手刀上段内打ち",
+  "reading": "szuto dzodan uczi-uczi",
+  "category": "Uderzenia",
+  "description": "Wewnętrzne uderzenie krawędzią dłoni na poziom głowy (uchi-uchi), wykonywane po łuku od zewnątrz do środka.",
+  "tags": [
+    "Shūto",
+    "Jōdan",
+    "Uchi"
+  ],
+  "focus": "Łuk do wewnątrz",
+  "aliases": [
+    "Shūto jōdan uchi-uchi",
+    "Shuto jodan uchi-uchi",
+    "Shuto jodan uchi uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "shuto-uchi-uchi-jodan-f1.mp4",
+      "label": "Shūto jōdan uchi-uchi (uchi) — widok z przodu 1",
+      "alt": "Shūto jōdan uchi-uchi (uchi): widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shuto-uchi-uchi-jodan-f2.mp4",
+      "label": "Shūto jōdan uchi-uchi (uchi) — widok z przodu 2",
+      "alt": "Shūto jōdan uchi-uchi (uchi): widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shuto-uchi-uchi-jodan-s1.mp4",
+      "label": "Shūto jōdan uchi-uchi (uchi) — widok z boku 1",
+      "alt": "Shūto jōdan uchi-uchi (uchi): widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shuto-uchi-uchi-jodan-s2.mp4",
+      "label": "Shūto jōdan uchi-uchi (uchi) — widok z boku 2",
+      "alt": "Shūto jōdan uchi-uchi (uchi): widok z boku 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Wewnętrzne uderzenie krawędzią dłoni na poziom górny.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Poprowadź łuk ku środkowi na wysokości głowy. Pierwsze uchi oznacza tutaj wnętrze, a drugie uchi — uderzenie."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Dwa słowa uchi mają różne znaczenia. Sprawdź zarówno wewnętrzny charakter ruchu, jak i to, że wykonujesz uderzenie, a nie blok."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Shūto",
+        "polish": "miecz dłoni; shu — ręka, tō — ostrze, zewnętrzna krawędź dłoni"
+      },
+      {
+        "term": "jōdan",
+        "polish": "poziom górny; jō — góra, dan — poziom"
+      },
+      {
+        "term": "uchi",
+        "polish": "wewnętrzny, od wewnątrz (内); kierunek określa całe złożenie"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}

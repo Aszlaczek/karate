@@ -1,0 +1,67 @@
+{
+  "id": "seiken-juji-uke",
+  "name": "Seiken jūji-uke",
+  "japanese": "正拳十字受け",
+  "reading": "sejken dzudzi-uke",
+  "category": "Bloki",
+  "description": "Blok skrzyżowanymi przedramionami w strefie jōdan lub gedan.",
+  "tags": [
+    "Seiken",
+    "Jūji",
+    "Uke"
+  ],
+  "focus": "Moment skrzyżowania",
+  "aliases": [
+    "Seiken jūji-uke",
+    "Seiken juji-uke",
+    "Seiken juji uke"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "seiken-juji-uke-gedan-f1.mp4",
+      "label": "Seiken jūji-uke (jūji) — widok z przodu 1",
+      "alt": "Seiken jūji-uke (jūji): widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "seiken-juji-uke-gedan-f2.mp4",
+      "label": "Seiken jūji-uke (jūji) — widok z przodu 2",
+      "alt": "Seiken jūji-uke (jūji): widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "seiken-juji-uke-gedan-s1.mp4",
+      "label": "Seiken jūji-uke (jūji) — widok z boku 1",
+      "alt": "Seiken jūji-uke (jūji): widok z boku 1. Nagranie z dojo.",
+      "zone": "gedan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Blok krzyżowy przy zamkniętych pięściach.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Skrzyżuj przedramiona przed wyznaczoną strefą. Jūji odnosi się do krzyża, a poziom górny lub dolny trzeba ustalić osobno."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Krzyż tworzą przedramiona, nie same zaciśnięte dłonie. Ustal poziom bloku przed przygotowaniem i utrzymuj oba łokcie pod kontrolą."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Seiken",
+        "polish": "przednia powierzchnia pięści; dosłownie „prawidłowa pięść”"
+      },
+      {
+        "term": "jūji",
+        "polish": "krzyż; dosłownie kształt znaku dziesięć (十)"
+      },
+      {
+        "term": "uke",
+        "polish": "przyjęcie; w karate blok lub przechwycenie"
+      }
+    ]
+  }
+}

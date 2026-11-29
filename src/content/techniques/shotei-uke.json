@@ -1,0 +1,91 @@
+{
+  "id": "shotei-uke",
+  "name": "Shōtei uke",
+  "japanese": "掌底受け",
+  "reading": "szotej uke",
+  "category": "Bloki",
+  "description": "Blok nasadą dłoni w strefach jōdan, chūdan i gedan.",
+  "tags": [
+    "Shōtei",
+    "Uke"
+  ],
+  "focus": "Ułożenie nadgarstka",
+  "aliases": [
+    "Shōtei uke",
+    "Shotei uke"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "shotei-uke-chudan-f1.mp4",
+      "label": "Shōtei uke (shōtei) — widok z przodu 1",
+      "alt": "Shōtei uke (shōtei): widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "shotei-uke-chudan-f2.mp4",
+      "label": "Shōtei uke (shōtei) — widok z przodu 2",
+      "alt": "Shōtei uke (shōtei): widok z przodu 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "shotei-uke-gedan-f1.mp4",
+      "label": "Shōtei uke (shōtei) — widok z przodu 1",
+      "alt": "Shōtei uke (shōtei): widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "shotei-uke-gedan-f2.mp4",
+      "label": "Shōtei uke (shōtei) — widok z przodu 2",
+      "alt": "Shōtei uke (shōtei): widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "shote-uke-gedan-s1.mp4",
+      "label": "Shōtei uke — widok z boku 1",
+      "alt": "Shōtei uke: widok z boku 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "shotei-uke-chudan-s1.mp4",
+      "label": "Shōtei uke (shōtei) — widok z boku 1",
+      "alt": "Shōtei uke (shōtei): widok z boku 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "shotei-uke-chudan-s2.mp4",
+      "label": "Shōtei uke (shōtei) — widok z boku 2",
+      "alt": "Shōtei uke (shōtei): widok z boku 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "shotei-uke-gedan-s1.mp4",
+      "label": "Shōtei uke (shōtei) — widok z boku 1",
+      "alt": "Shōtei uke (shōtei): widok z boku 1. Nagranie z dojo.",
+      "zone": "gedan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Blok nasadą dłoni.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Skieruj nasadę dłoni na linię przechwycenia i utrzymuj kontrolę nadgarstka. Dobierz wysokość do wskazanej wersji bloku."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Nasada dłoni ma pozostawać ustawiona do przechwycenia. Nadmiernie rozstawione palce nie zastąpią właściwego kierunku nacisku."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Shōtei",
+        "polish": "nasada dłoni; shō — dłoń, tei — podstawa"
+      },
+      {
+        "term": "uke",
+        "polish": "przyjęcie; w karate blok lub przechwycenie"
+      }
+    ]
+  }
+}

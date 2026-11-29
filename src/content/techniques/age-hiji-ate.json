@@ -1,0 +1,72 @@
+{
+  "id": "age-hiji-ate",
+  "name": "Age hiji-ate",
+  "japanese": "上げ肘当て",
+  "reading": "age hidzi-ate",
+  "category": "Uderzenia",
+  "description": "Uderzenie łokciem od dołu do góry (jōdan, chūdan), np. w podbródek.",
+  "tags": [
+    "Age",
+    "Hiji-ate",
+    "Jōdan",
+    "Chūdan"
+  ],
+  "focus": "Tor od dołu w górę",
+  "aliases": [
+    "Age hiji-ate"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "age-hiji-ate-jodan-f1.mp4",
+      "label": "Age hiji-ate (age) — widok z przodu 1",
+      "alt": "Age hiji-ate (age): widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "age-hiji-ate-jodan-f2.mp4",
+      "label": "Age hiji-ate (age) — widok z przodu 2",
+      "alt": "Age hiji-ate (age): widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "age-hiji-ate-jodan-s1.mp4",
+      "label": "Age hiji-ate (age) — widok z boku 1",
+      "alt": "Age hiji-ate (age): widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "age-hiji-ate-jodan-s2.mp4",
+      "label": "Age hiji-ate (age) — widok z boku 2",
+      "alt": "Age hiji-ate (age): widok z boku 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Wznoszące uderzenie łokciem.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Poprowadź ugięty łokieć od dołu w górę. Sprawdź, czy podnoszenie barku nie zastępuje pracy całej postawy."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Zatrzymaj wznoszenie na zadanym poziomie. Uniesiony łokieć nie powinien pociągać tułowia w nadmierny przeprost."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Age",
+        "polish": "unoszenie, w górę"
+      },
+      {
+        "term": "hiji",
+        "polish": "łokieć"
+      },
+      {
+        "term": "ate",
+        "polish": "trafienie, przyłożenie uderzenia"
+      }
+    ]
+  }
+}

@@ -56,7 +56,6 @@ const TechniquesSection = ({
             <GlossaryCard
               key={item.entry.id}
               entry={item.entry}
-              category={lookup?.category ?? item.category}
               static={false}
               onClick={() => openGlossaryEntry(item.entry, lookup?.category ?? item.category)}
             />

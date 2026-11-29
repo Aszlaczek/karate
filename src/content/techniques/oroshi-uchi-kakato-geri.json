@@ -1,0 +1,68 @@
+{
+  "id": "oroshi-uchi-kakato-geri",
+  "name": "Oroshi uchi kakato-geri",
+  "japanese": "下ろし内踵蹴り",
+  "reading": "orosi uczi kakato-geri",
+  "category": "Kopnięcia",
+  "description": "Opadające kopnięcie piętą od wewnątrz.",
+  "tags": [
+    "Oroshi",
+    "Uchi",
+    "Kakato"
+  ],
+  "focus": "Tor z góry w dół",
+  "aliases": [
+    "Oroshi-kakato-geri",
+    "Oroshi uchi kakato-geri",
+    "Oroshi uchi kakato geri"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "oroshi-uchi-geri-kakato-f1.mp4",
+      "label": "Oroshi uchi kakato-geri (kakato) — widok z przodu 1",
+      "alt": "Oroshi uchi kakato-geri (kakato): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "oroshi-uchi-geri-kakato-f2.mp4",
+      "label": "Oroshi uchi kakato-geri (kakato) — widok z przodu 2",
+      "alt": "Oroshi uchi kakato-geri (kakato): widok z przodu 2. Nagranie z dojo."
+    },
+    {
+      "source": "oroshi-uchi-geri-kakato-s1.mp4",
+      "label": "Oroshi uchi kakato-geri (kakato) — widok z boku 1",
+      "alt": "Oroshi uchi kakato-geri (kakato): widok z boku 1. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Opadające kopnięcie piętą z przygotowaniem od wewnątrz.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Wprowadź nogę łukiem od wewnątrz, a następnie opuść piętę. Kontroluj zejście nogi, zamiast swobodnie upuszczać ją na cel."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Rozdziel przygotowanie od wewnątrz i opadanie pięty. Nie pomijaj kontroli nad nogą po minięciu najwyższego punktu."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Oroshi",
+        "polish": "opuszczanie, ruch z góry w dół"
+      },
+      {
+        "term": "uchi",
+        "polish": "wewnętrzny, od wewnątrz (内); kierunek określa całe złożenie"
+      },
+      {
+        "term": "kakato",
+        "polish": "pięta"
+      },
+      {
+        "term": "geri",
+        "polish": "kopnięcie; forma keri używana w złożeniach"
+      }
+    ]
+  }
+}

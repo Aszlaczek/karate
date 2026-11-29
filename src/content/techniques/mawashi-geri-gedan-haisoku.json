@@ -1,0 +1,71 @@
+{
+  "id": "mawashi-geri-gedan-haisoku",
+  "name": "Mawashi-geri gedan (haisoku)",
+  "japanese": "回し蹴り下段",
+  "reading": "mawaszi-geri gedan (hajsoku)",
+  "category": "Kopnięcia",
+  "description": "Okrężne kopnięcie w strefie dolnej (np. w udo) podbiciem (haisoku).",
+  "tags": [
+    "Mawashi-geri",
+    "Gedan",
+    "Haisoku"
+  ],
+  "focus": "Rotacja biodra i podbicie",
+  "aliases": [
+    "Mawashi-geri gedan (haisoku)",
+    "Mawashi geri gedan (haisoku)",
+    "Mawashi gedan (haisoku)"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "mawashi-geri-haisoku-gedan-f1.mp4",
+      "label": "Mawashi-geri gedan (haisoku) (haisoku) — widok z przodu 1",
+      "alt": "Mawashi-geri gedan (haisoku) (haisoku): widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "mawashi-geri-haisoku-gedan-f2.mp4",
+      "label": "Mawashi-geri gedan (haisoku) (haisoku) — widok z przodu 2",
+      "alt": "Mawashi-geri gedan (haisoku) (haisoku): widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "mawashi-geri-haisoku-gedan-f3.mp4",
+      "label": "Mawashi-geri gedan (haisoku) (haisoku) — widok z przodu 3",
+      "alt": "Mawashi-geri gedan (haisoku) (haisoku): widok z przodu 3. Nagranie z dojo.",
+      "zone": "gedan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Okrężne kopnięcie dolne podbiciem.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Prowadź nogę po łuku ku dolnej strefie i zgraj obrót biodra ze stopą podporową. W tym wariancie nazwano podbicie, a nie piszczel."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Gedan wskazuje dolny poziom, a haisoku podbicie. Odróżnij ten wariant od kopnięcia piszczelą, nawet gdy oba są wykonywane po łuku."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Mawashi",
+        "polish": "obrót, ruch okrężny"
+      },
+      {
+        "term": "geri",
+        "polish": "kopnięcie; forma keri używana w złożeniach"
+      },
+      {
+        "term": "gedan",
+        "polish": "poziom dolny; ge — dół, dan — poziom"
+      },
+      {
+        "term": "haisoku",
+        "polish": "podbicie, grzbiet stopy"
+      }
+    ]
+  }
+}

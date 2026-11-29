@@ -1,0 +1,69 @@
+{
+  "id": "shuto-sakotsu-uchi",
+  "name": "Shūto sakotsu-uchi",
+  "japanese": "手刀鎖骨打ち",
+  "reading": "szuto sakocu-uczi",
+  "category": "Uderzenia",
+  "description": "Uderzenie krawędzią dłoni (shuto) w obojczyk (sakotsu), z góry po skosie.",
+  "tags": [
+    "Shūto",
+    "Sakotsu",
+    "Uchi"
+  ],
+  "focus": "Skośny tor z góry",
+  "aliases": [
+    "Shūto sakotsu-uchi",
+    "Shuto sakotsu-uchi",
+    "Shuto sakotsu uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "shuto-sakotsu-uchi-f1.mp4",
+      "label": "Shūto sakotsu-uchi (uchi) — widok z przodu 1",
+      "alt": "Shūto sakotsu-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "shuto-sakotsu-uchi-f2.mp4",
+      "label": "Shūto sakotsu-uchi (uchi) — widok z przodu 2",
+      "alt": "Shūto sakotsu-uchi (uchi): widok z przodu 2. Nagranie z dojo."
+    },
+    {
+      "source": "shuto-sakotsu-uchi-s1.mp4",
+      "label": "Shūto sakotsu-uchi (uchi) — widok z boku 1",
+      "alt": "Shūto sakotsu-uchi (uchi): widok z boku 1. Nagranie z dojo."
+    },
+    {
+      "source": "shuto-sakotsu-uchi-s2.mp4",
+      "label": "Shūto sakotsu-uchi (uchi) — widok z boku 2",
+      "alt": "Shūto sakotsu-uchi (uchi): widok z boku 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie zewnętrzną krawędzią dłoni w kierunku obojczyka.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Poprowadź krawędź dłoni opadającym torem ku linii obojczyka. Kontroluj zatrzymanie i nie rozchylaj palców w końcowej fazie."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Sakotsu wskazuje obojczyk, więc kontroluj cel oraz opadającą linię. Nie traktuj tej wersji jak poziomego ruchu na twarz."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Shūto",
+        "polish": "miecz dłoni; shu — ręka, tō — ostrze, zewnętrzna krawędź dłoni"
+      },
+      {
+        "term": "sakotsu",
+        "polish": "obojczyk"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}

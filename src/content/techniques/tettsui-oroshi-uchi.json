@@ -1,0 +1,62 @@
+{
+  "id": "tettsui-oroshi-uchi",
+  "name": "Tettsui oroshi-uchi",
+  "japanese": "鉄槌下ろし打ち",
+  "reading": "tecuj orosi-uczi",
+  "category": "Uderzenia",
+  "description": "Uderzenie „młotem” (dolna krawędź pięści) z góry w dół. Zamach z wysokości głowy, kontakt na dole ruchu.",
+  "tags": [
+    "Tettsui",
+    "Oroshi",
+    "Uchi"
+  ],
+  "focus": "Tor z góry w dół",
+  "aliases": [
+    "Tettsui oroshi-uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "tettsui-oroshi-uchi-f1.mp4",
+      "label": "Tettsui oroshi-uchi (uchi) — widok z przodu 1",
+      "alt": "Tettsui oroshi-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "tettsui-oroshi-uchi-d1.mp4",
+      "label": "Tettsui oroshi-uchi (uchi) — detal 1",
+      "alt": "Tettsui oroshi-uchi (uchi): zbliżenie na detal techniki 1. Nagranie z dojo."
+    },
+    {
+      "source": "tettsui-oroshi-uchi-d2.mp4",
+      "label": "Tettsui oroshi-uchi (uchi) — detal 2",
+      "alt": "Tettsui oroshi-uchi (uchi): zbliżenie na detal techniki 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Opadające uderzenie dolną powierzchnią pięści — młotem.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Poprowadź zamkniętą pięść z góry w dół. Powierzchnią kontaktu jest jej dolny brzeg, nie przednie kłykcie."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Zatrzymaj pięść na zadanej wysokości. Kontroluj nadgarstek, aby dolna powierzchnia pięści pozostała przedłużeniem toru przedramienia."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Tettsui",
+        "polish": "żelazny młot; dolna powierzchnia zamkniętej pięści"
+      },
+      {
+        "term": "oroshi",
+        "polish": "opuszczanie, ruch z góry w dół"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}

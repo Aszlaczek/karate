@@ -8,38 +8,49 @@ const category = glossary.find((item) => item.id === "pozycje")!;
 const noImageCategory = glossary.find((item) => item.id === "trening-komendy")!;
 const entry = (id: string) => category.entries.find((item) => item.id === id)!;
 
-describe("zdjęcie hasła słownika", () => {
-  it("zostaje na kafelku jako miniatura z opisem hasła", () => {
-    const expected = [
-      ["fudo", "/images/glossary/stances/Fudo-Dachi.png"],
-      ["seiza", "/images/glossary/stances/Seiza.jpg"],
-    ];
+describe("filmy i zdjęcia postaw", () => {
+  it("kafelek postawy z filmem pokazuje lokalne zdjęcie i znacznik filmu", () => {
+    const { container } = render(<GlossaryCard entry={entry("fudo")} static />);
+    const img = container.querySelector(".glossary-image img");
 
-    for (const [id, src] of expected) {
-      const { container, unmount } = render(
-        <GlossaryCard entry={entry(id)} category={category} static />,
-      );
-      const img = container.querySelector(".glossary-image img");
-
-      expect(img).not.toBeNull();
-      expect(img?.getAttribute("alt")).toBe(entry(id).term);
-      expect(img?.getAttribute("src")).toContain(src);
-      unmount();
-    }
+    expect(img).not.toBeNull();
+    expect(img?.getAttribute("src")).toContain("/images/glossary/stances/Fudo-Dachi.png");
+    expect(img?.getAttribute("alt")).toBe("Fudo dachi");
+    expect(container.querySelector(".media-card-play")).not.toBeNull();
   });
 
-  it("pojawia się w modalu jako jedyne zdjęcie, bez galerii", async () => {
+  it("postawa z filmem otwiera galerię ze zdjęciem jako pierwszym slajdem", () => {
     const { container } = render(
       <GlossaryEntryModal entry={entry("fudo")} category={category} onClose={vi.fn()} />,
     );
 
-    expect(await screen.findByRole("img", { name: "Fudo dachi" })).toBeInTheDocument();
-    expect(container.querySelector("img.glossary-photo")).not.toBeNull();
-    expect(screen.queryByText(/1 \/ 1/)).not.toBeInTheDocument();
-    expect(screen.queryByLabelText(/Nagranie z dojo/)).not.toBeInTheDocument();
+    expect(screen.getByText("1 / 2")).toBeInTheDocument();
+    expect(container.querySelector(".media-gallery")).not.toBeNull();
+    expect(container.querySelector("img.technique-media")?.getAttribute("src")).toContain(
+      "/images/glossary/stances/Fudo-Dachi.png",
+    );
+    expect(container.querySelector("img.glossary-photo")).toBeNull();
   });
 
-  it("dla hasła bez zdjęcia pokazuje placeholder", async () => {
+  it("galeria postawy zawiera zdjęcie i wszystkie filmy", () => {
+    render(<GlossaryEntryModal entry={entry("kokutsu")} category={category} onClose={vi.fn()} />);
+
+    expect(screen.getByText("1 / 4")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Kokutsu dachi — zdjęcie" })).toBeInTheDocument();
+    expect(screen.getAllByRole("button", { name: /Kokutsu dachi — .* — film/ })).toHaveLength(3);
+  });
+
+  it("postawa bez filmu zostaje przy jednym zdjęciu w modalu", () => {
+    const { container } = render(
+      <GlossaryEntryModal entry={entry("seiza")} category={category} onClose={vi.fn()} />,
+    );
+
+    expect(screen.getByRole("img", { name: "Seiza" })).toBeInTheDocument();
+    expect(container.querySelector("img.glossary-photo")).not.toBeNull();
+    expect(container.querySelector(".media-gallery")).toBeNull();
+  });
+
+  it("hasło bez zdjęcia i filmu pokazuje placeholder", () => {
     const { container } = render(
       <GlossaryEntryModal
         entry={noImageCategory.entries.find((item) => item.id === "kihon")!}
@@ -48,7 +59,7 @@ describe("zdjęcie hasła słownika", () => {
       />,
     );
 
-    expect(await screen.findByText(/Wymowa:/)).toBeInTheDocument();
+    expect(screen.getByText(/Wymowa:/)).toBeInTheDocument();
     expect(container.querySelector("img.glossary-photo")).toBeNull();
     expect(container.querySelector(".glossary-visual-placeholder")).not.toBeNull();
   });

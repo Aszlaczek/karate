@@ -1,0 +1,59 @@
+{
+  "id": "uraken-sayu-uchi",
+  "name": "Uraken sayū-uchi",
+  "japanese": "裏拳左右打ち",
+  "reading": "uraken saju-uczi",
+  "category": "Uderzenia",
+  "description": "Uderzenie grzbietem pięści w bok (z lewej lub prawej), po krótkim łuku.",
+  "tags": [
+    "Uraken",
+    "Sayū",
+    "Uchi"
+  ],
+  "focus": "Krótki boczny łuk",
+  "aliases": [
+    "Uraken sayū-uchi",
+    "Uraken sayu-uchi",
+    "Uraken sayu uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "uraken-sayu-uchi-f1.mp4",
+      "label": "Uraken sayū-uchi (uchi) — widok z przodu 1",
+      "alt": "Uraken sayū-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "uraken-sayu-uchi-f2.mp4",
+      "label": "Uraken sayū-uchi (uchi) — widok z przodu 2",
+      "alt": "Uraken sayū-uchi (uchi): widok z przodu 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie grzbietem pięści w lewo i w prawo.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Przenoś uwagę między bocznymi kierunkami i sprawdzaj symetrię ruchu. Sayū określa obie strony, nie jeden stały cel."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Ćwicz obie strony z podobnym zasięgiem i zatrzymaniem. Najpierw skieruj uwagę na nowy cel, zamiast machać ręką bez kontroli kierunku."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Uraken",
+        "polish": "grzbiet pięści; ura — tył, ken — pięść"
+      },
+      {
+        "term": "sayū",
+        "polish": "lewo i prawo"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}

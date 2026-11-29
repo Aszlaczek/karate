@@ -1,5 +1,6 @@
 import { Link } from "react-router";
-import { CATEGORIES, levels, techniques } from "@/data";
+import { CATEGORIES, heroImage, levels, techniques } from "@/data";
+import { resolveMediaSrc } from "@/features/technique/components/media";
 import Icon from "@/components/ui/Icon";
 
 const Hero = () => (
@@ -20,7 +21,7 @@ const Hero = () => (
     </div>
     <div className="hero-visual">
       <img
-        src={`${import.meta.env.BASE_URL}images/hero/osu-no-seishin.jpg`}
+        src={resolveMediaSrc(heroImage)}
         alt="Karateka zawiązujący czarny pas na białym dogi"
       />
       <div className="photo-wash" />

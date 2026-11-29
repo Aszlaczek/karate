@@ -1,0 +1,95 @@
+{
+  "id": "hira-ken-tsuki",
+  "name": "Hira-ken tsuki",
+  "japanese": "平拳突き",
+  "reading": "hira-ken cuki",
+  "category": "Uderzenia",
+  "description": "Uderzenie „płaską pięścią” (palce zgięte w środkowych stawach) w strefy jōdan i chūdan.",
+  "tags": [
+    "Hira-ken",
+    "Tsuki"
+  ],
+  "focus": "Ułożenie palców",
+  "aliases": [
+    "Hira-ken tsuki",
+    "Hira ken tsuki"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "hira-ken-tsuki-chudan-f1.mp4",
+      "label": "Hira-ken tsuki — widok z przodu 1",
+      "alt": "Hira-ken tsuki: widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "hira-ken-tsuki-chudan-f2.mp4",
+      "label": "Hira-ken tsuki — widok z przodu 2",
+      "alt": "Hira-ken tsuki: widok z przodu 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "hira-ken-tsuki-jodan-f1.mp4",
+      "label": "Hira-ken tsuki — widok z przodu 1",
+      "alt": "Hira-ken tsuki: widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "hira-ken-tsuki-jodan-f2.mp4",
+      "label": "Hira-ken tsuki — widok z przodu 2",
+      "alt": "Hira-ken tsuki: widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "hira-ken-tsuki-chudan-s1.mp4",
+      "label": "Hira-ken tsuki — widok z boku 1",
+      "alt": "Hira-ken tsuki: widok z boku 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "hira-ken-tsuki-chudan-s2.mp4",
+      "label": "Hira-ken tsuki — widok z boku 2",
+      "alt": "Hira-ken tsuki: widok z boku 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "hira-ken-tsuki-jodan-s1.mp4",
+      "label": "Hira-ken tsuki — widok z boku 1",
+      "alt": "Hira-ken tsuki: widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "hira-ken-tsuki-jodan-s2.mp4",
+      "label": "Hira-ken tsuki — widok z boku 2",
+      "alt": "Hira-ken tsuki: widok z boku 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Proste uderzenie płaską pięścią.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Uformuj płaską pięść z palcami zgiętymi w środkowych stawach. Sprawdź ich ustawienie i prosty tor, zanim dodasz jakiekolwiek obciążenie."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Sprawdź kształt płaskiej pięści bez obciążenia. Palce zgięte w środkowych stawach nie mogą rozluźniać się przy wyproście ręki."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Hira",
+        "polish": "płaski"
+      },
+      {
+        "term": "ken",
+        "polish": "pięść"
+      },
+      {
+        "term": "tsuki",
+        "polish": "pchnięcie, proste uderzenie (także zapisywane zuki)"
+      }
+    ]
+  }
+}

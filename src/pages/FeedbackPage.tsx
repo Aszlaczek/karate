@@ -1,4 +1,4 @@
-import { feedbackConfig } from "@/data/learning";
+import { feedbackConfig } from "@/data";
 import { useDocumentTitle } from "@/hooks/useDocumentTitle";
 import FeedbackForm from "@/features/feedback/components/FeedbackForm";
 

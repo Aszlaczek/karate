@@ -4,23 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "predev": "npm run data:build",
     "dev": "vite",
-    "prebuild": "npm run data:build",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "data:build": "node scripts/build-content.mjs",
-    "preaudit": "npm run data:build",
-    "audit": "node scripts/audit-danych.mjs",
-    "media:verify": "node scripts/verify-media.mjs",
-    "media:prepare": "node scripts/prepare-media.mjs",
-    "media:sync": "node scripts/sync-media.mjs",
-    "technique:new": "node scripts/technique-new.mjs",
-    "pretest": "npm run data:build",
     "test": "vitest run",
-    "pretest:watch": "npm run data:build",
     "test:watch": "vitest",
-    "check": "npm run media:verify && npm run audit && npm test && npm run build"
+    "check": "npm test && npm run build"
   },
   "dependencies": {
     "react": "^19.2.0",
@@ -29,7 +18,6 @@
     "zustand": "^5.0.15"
   },
   "devDependencies": {
-    "@aws-sdk/client-s3": "^3.1176.0",
     "@tailwindcss/vite": "^4.1.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
@@ -38,7 +26,6 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "^5.0.0",
-    "ffmpeg-static": "^5.3.0",
     "jsdom": "^29.1.1",
     "tailwindcss": "^4.1.0",
     "typescript": "~5.9.0",
@@ -47,6 +34,6 @@
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
-    "ffmpeg-static@5.3.0": true
+    "fsevents@2.3.3": true
   }
 }

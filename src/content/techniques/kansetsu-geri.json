@@ -1,0 +1,53 @@
+{
+  "id": "kansetsu-geri",
+  "name": "Kansetsu-geri",
+  "japanese": "関節蹴り",
+  "reading": "kansecu-geri",
+  "category": "Kopnięcia",
+  "description": "Kopnięcie w staw (zwykle kolano) krawędzią stopy.",
+  "tags": [
+    "Kansetsu",
+    "Geri"
+  ],
+  "focus": "Kontrola dystansu",
+  "aliases": [
+    "Kansetsu-geri",
+    "Kansetsu geri"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "kansetsu-geri-f1.mp4",
+      "label": "Kansetsu-geri — widok z przodu 1",
+      "alt": "Kansetsu-geri: widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "kansetsu-geri-f2.mp4",
+      "label": "Kansetsu-geri — widok z przodu 2",
+      "alt": "Kansetsu-geri: widok z przodu 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Kopnięcie w kierunku stawu.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Wyznacz niski umowny cel i kontroluj wyprost nogi. Ćwicz tor bez kontaktu w staw partnera i bez przeprostu własnego kolana."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Ćwicz zatrzymanie przed umowną linią stawu. Kontrola końca ruchu jest konieczna zarówno dla nogi kopiącej, jak i bezpieczeństwa partnera."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Kansetsu",
+        "polish": "staw"
+      },
+      {
+        "term": "geri",
+        "polish": "kopnięcie; forma keri używana w złożeniach"
+      }
+    ]
+  }
+}

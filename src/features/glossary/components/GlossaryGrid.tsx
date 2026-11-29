@@ -42,7 +42,6 @@ export default function GlossaryGrid({
         <GlossaryCard
           key={entry.id}
           entry={entry}
-          category={activeCategory}
           static={isStatic}
           onClick={
             isStatic

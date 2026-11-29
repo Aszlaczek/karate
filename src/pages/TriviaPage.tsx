@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { karateFacts, karateHistory } from "@/data/learning";
+import { karateFacts, karateHistory } from "@/data";
 import { useDocumentTitle } from "@/hooks/useDocumentTitle";
 import ContentSources from "@/features/learning/components/ContentSources";
 

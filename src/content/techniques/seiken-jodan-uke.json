@@ -1,0 +1,85 @@
+{
+  "id": "seiken-jodan-uke",
+  "name": "Seiken jōdan uke",
+  "japanese": "正拳上段受け",
+  "reading": "sejken dzodan uke",
+  "category": "Bloki",
+  "description": "Blok pięścią chroniący strefę górną (jōdan). Przedramię wznosi się po osi przed twarzą.",
+  "tags": [
+    "Seiken",
+    "Jōdan",
+    "Uke"
+  ],
+  "focus": "Tor przedramienia",
+  "aliases": [
+    "Jodan-uke",
+    "Seiken jōdan uke",
+    "Seiken jodan uke"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "seiken-juji-uke-jodan-f1.mp4",
+      "label": "Seiken jōdan uke (jūji) — widok z przodu 1",
+      "alt": "Seiken jōdan uke (jūji): widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "seiken-juji-uke-jodan-f2.mp4",
+      "label": "Seiken jōdan uke (jūji) — widok z przodu 2",
+      "alt": "Seiken jōdan uke (jūji): widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shotei-uke-jodan-f1.mp4",
+      "label": "Seiken jōdan uke (shōtei) — widok z przodu 1",
+      "alt": "Seiken jōdan uke (shōtei): widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shotei-uke-jodan-f2.mp4",
+      "label": "Seiken jōdan uke (shōtei) — widok z przodu 2",
+      "alt": "Seiken jōdan uke (shōtei): widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shotei-uke-jodan-s1.mp4",
+      "label": "Seiken jōdan uke (shōtei) — widok z boku 1",
+      "alt": "Seiken jōdan uke (shōtei): widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shotei-uke-jodan-s2.mp4",
+      "label": "Seiken jōdan uke (shōtei) — widok z boku 2",
+      "alt": "Seiken jōdan uke (shōtei): widok z boku 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Blok górny przy zamkniętej pięści.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Unieś przedramię przed głowę, utrzymując zamkniętą pięść. Nazwa seiken opisuje rękę; blok nie wymaga przyjmowania ataku samymi kłykciami."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Przedramię powinno osłaniać górną strefę bez zasłaniania sobie całego pola widzenia. Nie utożsamiaj zamkniętej pięści z miejscem przyjęcia ataku."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Seiken",
+        "polish": "przednia powierzchnia pięści; dosłownie „prawidłowa pięść”"
+      },
+      {
+        "term": "jōdan",
+        "polish": "poziom górny; jō — góra, dan — poziom"
+      },
+      {
+        "term": "uke",
+        "polish": "przyjęcie; w karate blok lub przechwycenie"
+      }
+    ]
+  }
+}

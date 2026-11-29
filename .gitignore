@@ -11,7 +11,4 @@ yarn-debug.log*
 yarn-error.log*
 .old_src
 media-source/*
-!media-source/README.md
-media-build/
-public/data/
 .env.r2

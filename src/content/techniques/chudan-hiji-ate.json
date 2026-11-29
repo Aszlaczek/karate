@@ -1,0 +1,74 @@
+{
+  "id": "chudan-hiji-ate",
+  "name": "Chūdan hiji-ate",
+  "japanese": "中段肘当て",
+  "reading": "czudan hidzi-ate",
+  "category": "Uderzenia",
+  "description": "Uderzenie łokciem w strefę środkową.",
+  "tags": [
+    "Chūdan",
+    "Hiji-ate",
+    "Łokieć"
+  ],
+  "focus": "Bliski dystans",
+  "aliases": [
+    "Hiji-ate",
+    "Chūdan hiji-ate",
+    "Chudan hiji-ate",
+    "Chudan hiji ate"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "hiji-ate-chudan-f1.mp4",
+      "label": "Chūdan hiji-ate — widok z przodu 1",
+      "alt": "Chūdan hiji-ate: widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "hiji-ate-chudan-f2.mp4",
+      "label": "Chūdan hiji-ate — widok z przodu 2",
+      "alt": "Chūdan hiji-ate: widok z przodu 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "hiji-ate-chudan-s1.mp4",
+      "label": "Chūdan hiji-ate — widok z boku 1",
+      "alt": "Chūdan hiji-ate: widok z boku 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "hiji-ate-chudan-s2.mp4",
+      "label": "Chūdan hiji-ate — widok z boku 2",
+      "alt": "Chūdan hiji-ate: widok z boku 2. Nagranie z dojo.",
+      "zone": "chudan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie łokciem na poziom środkowy.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Utrzymuj krótki dystans i kieruj łokieć w korpus umownego przeciwnika. Nie próbuj wydłużać zasięgu przez prostowanie ramienia."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Punkt końcowy znajduje się na wysokości korpusu. Nie podnoś łokcia do głowy wyłącznie po to, by zwiększyć zamach."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Chūdan",
+        "polish": "poziom środkowy; chū — środek, dan — poziom"
+      },
+      {
+        "term": "hiji",
+        "polish": "łokieć"
+      },
+      {
+        "term": "ate",
+        "polish": "trafienie, przyłożenie uderzenia"
+      }
+    ]
+  }
+}

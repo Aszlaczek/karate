@@ -9,7 +9,7 @@ const sokuto = category.entries.find((item) => item.id === "sokuto")!;
 
 describe("sokuto w ustawieniach stopy", () => {
   it("na kafelku pokazuje jedno zdjęcie z atrybutami hasła", () => {
-    const { container } = render(<GlossaryCard entry={sokuto} category={category} static />);
+    const { container } = render(<GlossaryCard entry={sokuto} static />);
     const images = container.querySelectorAll(".glossary-image img");
 
     expect(images).toHaveLength(1);

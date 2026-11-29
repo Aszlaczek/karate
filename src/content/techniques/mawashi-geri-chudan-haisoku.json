@@ -1,0 +1,77 @@
+{
+  "id": "mawashi-geri-chudan-haisoku",
+  "name": "Mawashi-geri chūdan (haisoku)",
+  "japanese": "回し蹴り中段",
+  "reading": "mawaszi-geri czudan",
+  "category": "Kopnięcia",
+  "description": "Okrężne kopnięcie w strefę środkową podbiciem (haisoku).",
+  "tags": [
+    "Mawashi-geri",
+    "Chūdan",
+    "Haisoku"
+  ],
+  "focus": "Rotacja biodra",
+  "aliases": [
+    "Mawashi-geri chūdan (haisoku)",
+    "Mawashi-geri chudan (haisoku)",
+    "Mawashi geri chudan (haisoku)"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "mawashi-geri-haisoku-chudan-f1.mp4",
+      "label": "Mawashi-geri chūdan (haisoku) — widok z przodu 1",
+      "alt": "Mawashi-geri chūdan (haisoku): widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "mawashi-geri-haisoku-chudan-f2.mp4",
+      "label": "Mawashi-geri chūdan (haisoku) — widok z przodu 2",
+      "alt": "Mawashi-geri chūdan (haisoku): widok z przodu 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "mawashi-geri-haisoku-chudan-s1.mp4",
+      "label": "Mawashi-geri chūdan (haisoku) — widok z boku 1",
+      "alt": "Mawashi-geri chūdan (haisoku): widok z boku 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "mawashi-geri-haisoku-chudan-s2.mp4",
+      "label": "Mawashi-geri chūdan (haisoku) — widok z boku 2",
+      "alt": "Mawashi-geri chūdan (haisoku): widok z boku 2. Nagranie z dojo.",
+      "zone": "chudan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Okrężne kopnięcie środkowe podbicie.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Wyznacz łuk na wysokości korpusu i wypnij podbicie przed ruchem."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Haisoku to podbicie — kontakt przebiega grzbietem stopy, nie przodem podeszwy."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Mawashi",
+        "polish": "obrót, ruch okrężny"
+      },
+      {
+        "term": "geri",
+        "polish": "kopnięcie; forma keri używana w złożeniach"
+      },
+      {
+        "term": "chūdan",
+        "polish": "poziom środkowy; chū — środek, dan — poziom"
+      },
+      {
+        "term": "haisoku",
+        "polish": "podbicie, grzbiet stopy"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { guides } from "@/data/learning";
+import { guides } from "@/data";
 import { useDocumentTitle } from "@/hooks/useDocumentTitle";
 import ContentSources from "@/features/learning/components/ContentSources";
 

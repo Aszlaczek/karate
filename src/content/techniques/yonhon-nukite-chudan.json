@@ -1,0 +1,60 @@
+{
+  "id": "yonhon-nukite-chudan",
+  "name": "Yonhon nukite chūdan",
+  "japanese": "四本貫手中段",
+  "reading": "jonhon nukite czudan",
+  "category": "Uderzenia",
+  "description": "Dźgnięcie czterema wyprostowanymi palcami w strefę środkową (np. splot słoneczny).",
+  "tags": [
+    "Nukite",
+    "Yonhon",
+    "Chūdan"
+  ],
+  "focus": "Sztywność palców",
+  "aliases": [
+    "Yonhon nukite chūdan",
+    "Yonhon nukite chudan"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "yonhon-nukite-chudan-f1.mp4",
+      "label": "Yonhon nukite chūdan — widok z przodu 1",
+      "alt": "Yonhon nukite chūdan: widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "yonhon-nukite-chudan-f2.mp4",
+      "label": "Yonhon nukite chūdan — widok z przodu 2",
+      "alt": "Yonhon nukite chūdan: widok z przodu 2. Nagranie z dojo.",
+      "zone": "chudan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie czterema palcami w poziom środkowy.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Zestaw cztery palce w powierzchnię ręki-włóczni i poprowadź dłoń na wysokości tułowia. Ułożenie palców sprawdzaj bez siłowego kontaktu."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Sprawdź ustawienie czterech palców oraz poziom korpusu. Dłoń nie powinna załamywać się w nadgarstku podczas prostego prowadzenia."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Yonhon",
+        "polish": "cztery; yon — cztery, hon — liczebnik (tu palców)"
+      },
+      {
+        "term": "nukite",
+        "polish": "ręka-włócznia; uderzenie końcami wyprostowanych palców"
+      },
+      {
+        "term": "chūdan",
+        "polish": "poziom środkowy; chū — środek, dan — poziom"
+      }
+    ]
+  }
+}

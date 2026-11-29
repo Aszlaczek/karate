@@ -1,0 +1,79 @@
+{
+  "id": "koken-uke",
+  "name": "Kōken uke",
+  "japanese": "弧拳受け",
+  "reading": "koken uke",
+  "category": "Bloki",
+  "description": "Blok nadgarstkiem (łukiem dłoni) w strefach jōdan, chūdan i gedan.",
+  "tags": [
+    "Kōken",
+    "Uke"
+  ],
+  "focus": "Ułożenie nadgarstka",
+  "aliases": [
+    "Kōken uke",
+    "Koken uke"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "koken-uke-chudan-f1.mp4",
+      "label": "Kōken uke — widok z przodu 1",
+      "alt": "Kōken uke: widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "koken-uke-chudan-f2.mp4",
+      "label": "Kōken uke — widok z przodu 2",
+      "alt": "Kōken uke: widok z przodu 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "koken-uke-gedan-f1.mp4",
+      "label": "Kōken uke — widok z przodu 1",
+      "alt": "Kōken uke: widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "koken-uke-gedan-f2.mp4",
+      "label": "Kōken uke — widok z przodu 2",
+      "alt": "Kōken uke: widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "koken-uke-jodan-f1.mp4",
+      "label": "Kōken uke — widok z przodu 1",
+      "alt": "Kōken uke: widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "koken-uke-jodan-f2.mp4",
+      "label": "Kōken uke — widok z przodu 2",
+      "alt": "Kōken uke: widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Blok powierzchnią zgiętego nadgarstka.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Uformuj nadgarstek i przeprowadź krótki ruch przechwycenia. Kontrola stawu jest ważniejsza od siłowego odpychania."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Zgięty nadgarstek powinien pozostać kontrolowany podczas przechwycenia. Nie wymuszaj większego zasięgu przez dodatkowe zaginanie stawu."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Kōken",
+        "polish": "łukowata pięść; powierzchnia zgiętego nadgarstka"
+      },
+      {
+        "term": "uke",
+        "polish": "przyjęcie; w karate blok lub przechwycenie"
+      }
+    ]
+  }
+}

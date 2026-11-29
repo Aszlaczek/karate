@@ -1,0 +1,70 @@
+{
+  "id": "uraken-shomen-uchi",
+  "name": "Uraken shōmen-uchi",
+  "japanese": "裏拳正面打ち",
+  "reading": "uraken szomen-uczi",
+  "category": "Uderzenia",
+  "description": "Uderzenie grzbietem pięści na wprost, w twarz. Szybkie, „biczowe” — uderzenie z łokcia i nadgarstka.",
+  "tags": [
+    "Uraken",
+    "Shōmen",
+    "Uchi"
+  ],
+  "focus": "Praca łokcia i nadgarstka",
+  "aliases": [
+    "Uraken",
+    "Uraken shōmen-uchi",
+    "Uraken shomen-uchi",
+    "Uraken shomen uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "uraken-shomen-uchi-f1.mp4",
+      "label": "Uraken shōmen-uchi (uchi) — widok z przodu 1",
+      "alt": "Uraken shōmen-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "uraken-shomen-uchi-f2.mp4",
+      "label": "Uraken shōmen-uchi (uchi) — widok z przodu 2",
+      "alt": "Uraken shōmen-uchi (uchi): widok z przodu 2. Nagranie z dojo."
+    },
+    {
+      "source": "uraken-shomen-uchi-s1.mp4",
+      "label": "Uraken shōmen-uchi (uchi) — widok z boku 1",
+      "alt": "Uraken shōmen-uchi (uchi): widok z boku 1. Nagranie z dojo."
+    },
+    {
+      "source": "uraken-shomen-uchi-s2.mp4",
+      "label": "Uraken shōmen-uchi (uchi) — widok z boku 2",
+      "alt": "Uraken shōmen-uchi (uchi): widok z boku 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie grzbietem pięści na wprost.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Wyprowadź krótki ruch grzbietem pięści przed siebie. Kontroluj wyprost łokcia i ustawienie nadgarstka, zamiast wymuszać zasięg całym barkiem."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Ruch kończy się przed Tobą, a nie szeroko z boku. Nadgarstek nie powinien bezwładnie załamywać się po zatrzymaniu ręki."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Uraken",
+        "polish": "grzbiet pięści; ura — tył, ken — pięść"
+      },
+      {
+        "term": "shōmen",
+        "polish": "przód, na wprost"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}

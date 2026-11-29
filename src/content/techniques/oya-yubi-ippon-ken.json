@@ -1,0 +1,75 @@
+{
+  "id": "oya-yubi-ippon-ken",
+  "name": "Oya-yubi ippon-ken",
+  "japanese": "親指一本拳",
+  "reading": "oja-jubi ippon-ken",
+  "category": "Uderzenia",
+  "description": "Uderzenie pięścią z wysuniętym kciukiem (jōdan, chūdan).",
+  "tags": [
+    "Oya-yubi",
+    "Ippon-ken"
+  ],
+  "focus": "Punktowy kontakt",
+  "aliases": [
+    "Oya-yubi ippon-ken",
+    "Oya yubi ippon ken"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "oya-yubi-ippon-ken-chudan-f1.mp4",
+      "label": "Oya-yubi ippon-ken — widok z przodu 1",
+      "alt": "Oya-yubi ippon-ken: widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "oya-yubi-ippon-ken-chudan-f2.mp4",
+      "label": "Oya-yubi ippon-ken — widok z przodu 2",
+      "alt": "Oya-yubi ippon-ken: widok z przodu 2. Nagranie z dojo.",
+      "zone": "chudan"
+    },
+    {
+      "source": "oya-yubi-ippon-ken-jodan-f1.mp4",
+      "label": "Oya-yubi ippon-ken — widok z przodu 1",
+      "alt": "Oya-yubi ippon-ken: widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "oya-yubi-ippon-ken-jodan-f2.mp4",
+      "label": "Oya-yubi ippon-ken — widok z przodu 2",
+      "alt": "Oya-yubi ippon-ken: widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Pięść z wyróżnionym stawem kciuka.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Rozpoznaj ustawienie kciuka w tej odmianie pięści i skontroluj je z instruktorem. Oya-yubi oznacza cały kciuk, nie dowolny palec."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Sprawdź, czy pozostałe palce stabilizują całą pięść. Nie ćwicz siłowego kontaktu wysuniętym, niepodpartym kciukiem."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Oya",
+        "polish": "rodzic; oya-yubi oznacza kciuk"
+      },
+      {
+        "term": "yubi",
+        "polish": "palec; naka-yubi oznacza palec środkowy"
+      },
+      {
+        "term": "ippon",
+        "polish": "jeden; ichi + hon, w złożeniu ippon"
+      },
+      {
+        "term": "ken",
+        "polish": "pięść"
+      }
+    ]
+  }
+}

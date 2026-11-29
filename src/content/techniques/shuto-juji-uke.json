@@ -1,0 +1,73 @@
+{
+  "id": "shuto-juji-uke",
+  "name": "Shūto jūji-uke",
+  "japanese": "手刀十字受け",
+  "reading": "szuto dzudzi-uke",
+  "category": "Bloki",
+  "description": "Blok skrzyżowanymi krawędziami dłoni (jōdan, gedan).",
+  "tags": [
+    "Shūto",
+    "Jūji",
+    "Uke"
+  ],
+  "focus": "Moment skrzyżowania",
+  "aliases": [
+    "Shūto jūji-uke",
+    "Shuto juji-uke",
+    "Shuto juji uke"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "shuto-juji-uke-gedan-f1.mp4",
+      "label": "Shūto jūji-uke (jūji) — widok z przodu 1",
+      "alt": "Shūto jūji-uke (jūji): widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "shuto-juji-uke-gedan-f2.mp4",
+      "label": "Shūto jūji-uke (jūji) — widok z przodu 2",
+      "alt": "Shūto jūji-uke (jūji): widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "shuto-juji-uke-gedan-s1.mp4",
+      "label": "Shūto jūji-uke (jūji) — widok z boku 1",
+      "alt": "Shūto jūji-uke (jūji): widok z boku 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "shuto-juji-uke-gedan-s2.mp4",
+      "label": "Shūto jūji-uke (jūji) — widok z boku 2",
+      "alt": "Shūto jūji-uke (jūji): widok z boku 2. Nagranie z dojo.",
+      "zone": "gedan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Blok krzyżowy z otwartymi dłońmi.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Zgraj skrzyżowanie przedramion z przyjęciem pozycji. Utrzymuj obie dłonie otwarte; wysokość bloku ustala zadana odmiana."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Utrzymuj otwarte dłonie bez przypadkowego zaciskania ich w pięści. Sprawdź miejsce skrzyżowania oraz osłonę wybranej strefy."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Shūto",
+        "polish": "miecz dłoni; shu — ręka, tō — ostrze, zewnętrzna krawędź dłoni"
+      },
+      {
+        "term": "jūji",
+        "polish": "krzyż; dosłownie kształt znaku dziesięć (十)"
+      },
+      {
+        "term": "uke",
+        "polish": "przyjęcie; w karate blok lub przechwycenie"
+      }
+    ]
+  }
+}

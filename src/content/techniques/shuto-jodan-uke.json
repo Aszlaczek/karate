@@ -1,0 +1,60 @@
+{
+  "id": "shuto-jodan-uke",
+  "name": "Shūto jōdan uke",
+  "japanese": "手刀上段受け",
+  "reading": "szuto dzodan uke",
+  "category": "Bloki",
+  "description": "Blok krawędzią dłoni w strefie górnej.",
+  "tags": [
+    "Shūto",
+    "Jōdan",
+    "Uke"
+  ],
+  "focus": "Przedramię w osi",
+  "aliases": [
+    "Shūto jōdan uke",
+    "Shuto jodan uke"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "shuto-jodan-uke-f1.mp4",
+      "label": "Shūto jōdan uke — widok z przodu 1",
+      "alt": "Shūto jōdan uke: widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shuto-jodan-uke-f2.mp4",
+      "label": "Shūto jōdan uke — widok z przodu 2",
+      "alt": "Shūto jōdan uke: widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Blok górny z otwartą dłonią ustawioną w shuto.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Unieś rękę do osłony głowy, zachowując kształt krawędzi dłoni. Nie myl pozycji dłoni z koniecznością kontaktu wyłącznie jej brzegiem."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Porównaj wysokość osłony z blokiem środkowym. Dłoń pozostaje otwarta, a ramię nie powinno zasłaniać całkowicie obserwacji celu."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Shūto",
+        "polish": "miecz dłoni; shu — ręka, tō — ostrze, zewnętrzna krawędź dłoni"
+      },
+      {
+        "term": "jōdan",
+        "polish": "poziom górny; jō — góra, dan — poziom"
+      },
+      {
+        "term": "uke",
+        "polish": "przyjęcie; w karate blok lub przechwycenie"
+      }
+    ]
+  }
+}

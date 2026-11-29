@@ -1,0 +1,77 @@
+{
+  "id": "mawashi-geri-jodan-chusoku",
+  "name": "Mawashi-geri jōdan (chūsoku)",
+  "japanese": "回し蹴り上段",
+  "reading": "mawaszi-geri dzodan",
+  "category": "Kopnięcia",
+  "description": "Okrężne kopnięcie na wysokość głowy przodem podeszwy (chūsoku).",
+  "tags": [
+    "Mawashi-geri",
+    "Jōdan",
+    "Chūsoku"
+  ],
+  "focus": "Rotacja biodra i wysokość",
+  "aliases": [
+    "Mawashi-geri jōdan (chūsoku)",
+    "Mawashi-geri jodan (chusoku)",
+    "Mawashi geri jodan (chusoku)"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "mawashi-geri-chusoku-jodan-f1.mp4",
+      "label": "Mawashi-geri jōdan (chūsoku) — widok z przodu 1",
+      "alt": "Mawashi-geri jōdan (chūsoku): widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "mawashi-geri-chusoku-jodan-f2.mp4",
+      "label": "Mawashi-geri jōdan (chūsoku) — widok z przodu 2",
+      "alt": "Mawashi-geri jōdan (chūsoku): widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "mawashi-geri-chusoku-jodan-s1.mp4",
+      "label": "Mawashi-geri jōdan (chūsoku) — widok z boku 1",
+      "alt": "Mawashi-geri jōdan (chūsoku): widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "mawashi-geri-chusoku-jodan-s2.mp4",
+      "label": "Mawashi-geri jōdan (chūsoku) — widok z boku 2",
+      "alt": "Mawashi-geri jōdan (chūsoku): widok z boku 2. Nagranie z dojo.",
+      "zone": "jodan"
+    }
+  ],
+  "knowledge": {
+    "translation": "Okrężne kopnięcie górne przednia część podeszwy.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Ustaw powierzchnię stopy przed ruchem po łuku na wysokość głowy i utrzymaj obrót nogi podporowej."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Chūsoku to przednia część podeszwy — palce nie przejmują kontaktu. Nie wymuszaj zakresu w kolanie."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Mawashi",
+        "polish": "obrót, ruch okrężny"
+      },
+      {
+        "term": "geri",
+        "polish": "kopnięcie; forma keri używana w złożeniach"
+      },
+      {
+        "term": "jōdan",
+        "polish": "poziom górny; jō — góra, dan — poziom"
+      },
+      {
+        "term": "chūsoku",
+        "polish": "przednia część podeszwy pod palcami stopy"
+      }
+    ]
+  }
+}

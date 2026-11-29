@@ -1,0 +1,64 @@
+{
+  "id": "tettsui-hizo-uchi",
+  "name": "Tettsui hizō-uchi",
+  "japanese": "鉄槌脾臓打ち",
+  "reading": "tecuj hidzo-uczi",
+  "category": "Uderzenia",
+  "description": "Uderzenie dolną krawędzią pięści w okolicę śledziony (hizō), ruchem bocznym lub skośnym.",
+  "tags": [
+    "Tettsui",
+    "Hizō",
+    "Uchi"
+  ],
+  "focus": "Skośny tor uderzenia",
+  "aliases": [
+    "Tettsui hizō-uchi",
+    "Tettsui hizo-uchi",
+    "Tettsui hizo uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "tettsui-hizo-uchi-f1.mp4",
+      "label": "Tettsui hizō-uchi (uchi) — widok z przodu 1",
+      "alt": "Tettsui hizō-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "tettsui-hizo-uchi-d1.mp4",
+      "label": "Tettsui hizō-uchi (uchi) — detal 1",
+      "alt": "Tettsui hizō-uchi (uchi): zbliżenie na detal techniki 1. Nagranie z dojo."
+    },
+    {
+      "source": "tettsui-hizo-uchi-d2.mp4",
+      "label": "Tettsui hizō-uchi (uchi) — detal 2",
+      "alt": "Tettsui hizō-uchi (uchi): zbliżenie na detal techniki 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie młotem pięści w okolicę śledziony.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Kieruj dolny brzeg pięści w bok tułowia umownego przeciwnika. Wysokość celu odróżnia tę wersję od uderzenia na skroń."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Hizō określa okolicę śledziony po lewej stronie ciała przeciwnika. To nazwa anatomiczna celu, a nie polecenie uderzania zawsze własną lewą ręką."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Tettsui",
+        "polish": "żelazny młot; dolna powierzchnia zamkniętej pięści"
+      },
+      {
+        "term": "hizō",
+        "polish": "śledziona; okolica lewego boku tułowia"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "seiken-ago-uchi",
+  "name": "Seiken ago-uchi",
+  "japanese": "正拳顎打ち",
+  "reading": "sejken ago-uczi",
+  "category": "Uderzenia",
+  "description": "Uderzenie pięścią w żuchwę. Wykonywane krótko, z wyprostem nóg i obrotem biodra.",
+  "tags": [
+    "Seiken",
+    "Ago",
+    "Uchi"
+  ],
+  "focus": "Droga pięści w przód",
+  "aliases": [
+    "Seiken ago-uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "seiken-ago-uchi-f1.mp4",
+      "label": "Seiken ago-uchi (uchi) — widok z przodu 1",
+      "alt": "Seiken ago-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "seiken-ago-uchi-f2.mp4",
+      "label": "Seiken ago-uchi (uchi) — widok z przodu 2",
+      "alt": "Seiken ago-uchi (uchi): widok z przodu 2. Nagranie z dojo."
+    },
+    {
+      "source": "seiken-ago-uchi-s1.mp4",
+      "label": "Seiken ago-uchi (uchi) — widok z boku 1",
+      "alt": "Seiken ago-uchi (uchi): widok z boku 1. Nagranie z dojo."
+    },
+    {
+      "source": "seiken-ago-uchi-s2.mp4",
+      "label": "Seiken ago-uchi (uchi) — widok z boku 2",
+      "alt": "Seiken ago-uchi (uchi): widok z boku 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie pięścią w kierunku podbródka.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Prowadź pięść krótkim ruchem ku podbródkowi umownego przeciwnika. Odróżnij tor tej techniki od długiego prostego uderzenia."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Zachowaj krótki tor i kontrolę cofnięcia ręki. Nadmierne unoszenie brody podczas własnego uderzenia odsłania głowę."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Seiken",
+        "polish": "przednia powierzchnia pięści; dosłownie „prawidłowa pięść”"
+      },
+      {
+        "term": "ago",
+        "polish": "żuchwa, podbródek"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}

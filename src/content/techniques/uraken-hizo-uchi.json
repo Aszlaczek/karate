@@ -1,0 +1,69 @@
+{
+  "id": "uraken-hizo-uchi",
+  "name": "Uraken hizō-uchi",
+  "japanese": "裏拳脾臓打ち",
+  "reading": "uraken hidzo-uczi",
+  "category": "Uderzenia",
+  "description": "Uderzenie grzbietem pięści w okolicę śledziony (hizō).",
+  "tags": [
+    "Uraken",
+    "Hizō",
+    "Uchi"
+  ],
+  "focus": "Cel: bok korpusu",
+  "aliases": [
+    "Uraken hizō-uchi",
+    "Uraken hizo-uchi",
+    "Uraken hizo uchi"
+  ],
+  "image": null,
+  "media": [
+    {
+      "source": "uraken-hizo-uchi-f1.mp4",
+      "label": "Uraken hizō-uchi (uchi) — widok z przodu 1",
+      "alt": "Uraken hizō-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "uraken-hizo-uchi-f2.mp4",
+      "label": "Uraken hizō-uchi (uchi) — widok z przodu 2",
+      "alt": "Uraken hizō-uchi (uchi): widok z przodu 2. Nagranie z dojo."
+    },
+    {
+      "source": "uraken-hizo-uchi-s1.mp4",
+      "label": "Uraken hizō-uchi (uchi) — widok z boku 1",
+      "alt": "Uraken hizō-uchi (uchi): widok z boku 1. Nagranie z dojo."
+    },
+    {
+      "source": "uraken-hizo-uchi-s2.mp4",
+      "label": "Uraken hizō-uchi (uchi) — widok z boku 2",
+      "alt": "Uraken hizō-uchi (uchi): widok z boku 2. Nagranie z dojo."
+    }
+  ],
+  "knowledge": {
+    "translation": "Uderzenie grzbietem pięści w okolicę śledziony.",
+    "sections": [
+      {
+        "title": "Ruch i powierzchnia kontaktu",
+        "body": "Ustaw wysokość ruchu na bok korpusu. Pracuje grzbiet pięści, co odróżnia tę technikę od tettsui hizō-uchi."
+      },
+      {
+        "title": "Na co zwrócić uwagę",
+        "body": "Porównaj powierzchnię kontaktu z tettsui: tutaj pracuje grzbiet pięści. Nie obracaj jej tak, by zamiast niego trafiał dolny brzeg."
+      }
+    ],
+    "nameParts": [
+      {
+        "term": "Uraken",
+        "polish": "grzbiet pięści; ura — tył, ken — pięść"
+      },
+      {
+        "term": "hizō",
+        "polish": "śledziona; okolica lewego boku tułowia"
+      },
+      {
+        "term": "uchi",
+        "polish": "uderzenie (打ち)"
+      }
+    ]
+  }
+}
