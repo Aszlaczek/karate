@@ -2,13 +2,21 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { filterTechniques, getTechniqueById, glossary, levels, techniques } from "@/data";
+import {
+  filterTechniques,
+  getTechniqueById,
+  glossary,
+  levels,
+  techniques,
+} from "@/data";
 import type { GlossaryCategorySource, TechniqueSource } from "@/data/types";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const content = join(here, "../../content");
-const readJson = (path: string) => JSON.parse(readFileSync(join(here, path), "utf8"));
-const publicFile = (path: string) => join(here, "../../../public", path.replace(/^\//, ""));
+const readJson = (path: string) =>
+  JSON.parse(readFileSync(join(here, path), "utf8"));
+const publicFile = (path: string) =>
+  join(here, "../../../public", path.replace(/^\//, ""));
 
 const order = readJson("../../content/techniques/_order.json") as string[];
 const techniqueFiles = readdirSync(join(content, "techniques"))
@@ -17,7 +25,9 @@ const techniqueFiles = readdirSync(join(content, "techniques"))
 const techniqueSources = order.map(
   (id) => readJson(`../../content/techniques/${id}.json`) as TechniqueSource,
 );
-const categories = readJson("../../content/glossary.json") as GlossaryCategorySource[];
+const categories = readJson(
+  "../../content/glossary.json",
+) as GlossaryCategorySource[];
 const levelSource = readJson("../../content/levels.json") as {
   number: number;
   groups: { items: { type: string; id?: string }[] }[];
@@ -25,7 +35,10 @@ const levelSource = readJson("../../content/levels.json") as {
 
 const mediaSource = /^[a-z0-9][a-z0-9._-]*\.mp4$/;
 
-const expectValidMedia = (id: string, media: { source: string; label: string; alt: string }[]) => {
+const expectValidMedia = (
+  id: string,
+  media: { source: string; label: string; alt: string }[],
+) => {
   const sources = media.map((item) => item.source);
   expect(new Set(sources).size).toBe(sources.length);
   for (const item of media) {
@@ -50,13 +63,18 @@ describe("jedno źródło treści", () => {
       expect(technique).not.toHaveProperty("infographic");
       expect(Array.isArray(technique.media)).toBe(true);
       expectValidMedia(technique.id, technique.media);
-      if (technique.image) expect(existsSync(publicFile(technique.image)), technique.image).toBe(true);
+      if (technique.image)
+        expect(existsSync(publicFile(technique.image)), technique.image).toBe(
+          true,
+        );
     }
   });
 
   it("słownik ma unikalne kategorie i hasła", () => {
     const categoryIds = categories.map((category) => category.id);
-    const entryIds = categories.flatMap((category) => category.entries.map((entry) => entry.id));
+    const entryIds = categories.flatMap((category) =>
+      category.entries.map((entry) => entry.id),
+    );
     expect(categories).toHaveLength(8);
     expect(new Set(categoryIds).size).toBe(categoryIds.length);
     expect(entryIds).toHaveLength(68);
@@ -67,7 +85,8 @@ describe("jedno źródło treści", () => {
     for (const category of categories) {
       for (const entry of category.entries) {
         expect(entry).not.toHaveProperty("levels");
-        if (entry.image) expect(existsSync(publicFile(entry.image)), entry.image).toBe(true);
+        if (entry.image)
+          expect(existsSync(publicFile(entry.image)), entry.image).toBe(true);
         expectValidMedia(entry.id, entry.media ?? []);
       }
     }
@@ -75,20 +94,28 @@ describe("jedno źródło treści", () => {
 
   it("poziomy wskazują wyłącznie istniejące techniki i hasła", () => {
     const techniqueIds = new Set(order);
-    const glossaryIds = new Set(categories.flatMap((category) => category.entries.map((entry) => entry.id)));
+    const glossaryIds = new Set(
+      categories.flatMap((category) =>
+        category.entries.map((entry) => entry.id),
+      ),
+    );
     expect(levelSource).toHaveLength(16);
     for (const level of levelSource) {
       for (const group of level.groups) {
         for (const item of group.items) {
-          if (item.type === "technique") expect(techniqueIds.has(item.id!)).toBe(true);
-          if (item.type === "glossary") expect(glossaryIds.has(item.id!)).toBe(true);
+          if (item.type === "technique")
+            expect(techniqueIds.has(item.id!)).toBe(true);
+          if (item.type === "glossary")
+            expect(glossaryIds.has(item.id!)).toBe(true);
         }
       }
     }
   });
 
   it("adres R2 jest publiczny i poprawny", () => {
-    const site = readJson("../../content/site.json") as { mediaBaseUrl: string };
+    const site = readJson("../../content/site.json") as {
+      mediaBaseUrl: string;
+    };
     expect(site.mediaBaseUrl).toMatch(/^https:\/\/[^/]+\/$/);
   });
 });
@@ -105,14 +132,18 @@ describe("dane w aplikacji", () => {
 
   it("poziomy są wyliczane z levels.json", () => {
     expect(getTechniqueById("mae-geri-chudan")?.levels).toEqual([9]);
-    const fudo = glossary.find((category) => category.id === "pozycje")?.entries.find((entry) => entry.id === "fudo");
+    const fudo = glossary
+      .find((category) => category.id === "pozycje")
+      ?.entries.find((entry) => entry.id === "fudo");
     expect(fudo?.levels).toEqual([0, 9, 10]);
     expect(levels.filter((level) => level.number === 9)).toHaveLength(1);
   });
 
   it("postawa używa lokalnego zdjęcia i ma osobne filmy", () => {
-    const fudo = glossary.find((category) => category.id === "pozycje")?.entries.find((entry) => entry.id === "fudo");
-    expect(fudo?.image).toBe("/images/glossary/stances/Fudo-Dachi.png");
+    const fudo = glossary
+      .find((category) => category.id === "pozycje")
+      ?.entries.find((entry) => entry.id === "fudo");
+    expect(fudo?.image).toBe("/images/glossary/stances/Fudo-Dachi.svg");
     expect(fudo?.media).toHaveLength(1);
     expect(fudo?.media[0].src).toContain("/fudo/video/fudo-dachi-f1.mp4");
   });
@@ -124,7 +155,14 @@ describe("dane w aplikacji", () => {
   });
 
   it("wyszukiwarka technik uwzględnia aliasy", () => {
-    const found = filterTechniques(techniques, "Wszystkie", "mae-geri chudan", null);
-    expect(found.some((technique) => technique.id === "mae-geri-chudan")).toBe(true);
+    const found = filterTechniques(
+      techniques,
+      "Wszystkie",
+      "mae-geri chudan",
+      null,
+    );
+    expect(found.some((technique) => technique.id === "mae-geri-chudan")).toBe(
+      true,
+    );
   });
 });
