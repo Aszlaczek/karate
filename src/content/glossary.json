@@ -119,15 +119,7 @@
         "image": null,
         "related": ["seiken-chudan-soto-uke", "seiken-gedan-barai"]
       },
-      {
-        "id": "hiza",
-        "term": "Kolano",
-        "japanese": "膝",
-        "reading": "hiza",
-        "description": "Punkt prowadzenia kopnięć (hiza-geri) oraz cel w strefie dolnej. W mae-geri kolano unosi się najpierw przed wyprostem.",
-        "image": "/images/glossary/human-parts/hiza.svg",
-        "related": ["mae-geri-chudan"]
-      },
+
       {
         "id": "ashi",
         "term": "Noga",
@@ -879,13 +871,22 @@
     "description": "Powierzchnie stopy używane w kopnięciach i przesunięciach.",
     "entries": [
       {
+        "id": "hiza",
+        "term": "Kolano",
+        "japanese": "膝",
+        "reading": "hiza",
+        "description": "Punkt prowadzenia kopnięć (hiza-geri) oraz cel w strefie dolnej. W mae-geri kolano unosi się najpierw przed wyprostem.",
+        "image": "/images/glossary/human-parts/hiza.svg",
+        "related": ["hiza-geri"]
+      },
+      {
         "id": "kakato",
         "term": "Pięta",
         "japanese": "踵",
         "reading": "kakato",
         "description": "Twarda część stopy używana m.in. w oroshi-kakato-geri (kopnięcie piętą z góry) i przy silnych wejściach.",
         "image": "/images/glossary/human-parts/kakato.svg",
-        "related": []
+        "related": ["mae-geri-chudan-kakato"]
       },
       {
         "id": "chusoku",
@@ -894,7 +895,11 @@
         "reading": "chusoku",
         "description": "Poduszka pod palcami — punkt kontaktu przy mae-geri i innych kopnięciach frontalnych. Palce są uniesione.",
         "image": "/images/glossary/human-parts/chusoku.svg",
-        "related": ["mae-geri-chudan"]
+        "related": [
+          "mae-geri-chudan",
+          "mawashi-geri-chudan-chusoku",
+          "mawashi-geri-jodan-chusoku"
+        ]
       },
       {
         "id": "haisoku",
@@ -905,7 +910,7 @@
         "image": "/images/glossary/human-parts/haisoku.svg",
         "related": [
           "mawashi-geri-gedan-haisoku",
-          "mawashi-geri-chudan-chusoku",
+          "mawashi-geri-chudan-haisoku",
           "mawashi-geri-chudan-haisoku"
         ]
       },
