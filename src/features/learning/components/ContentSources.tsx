@@ -7,7 +7,7 @@ export default function ContentSources({
 }) {
   return (
     <div className="content-sources">
-      {sources ? (
+      {sources.length > 0 ? (
         <>
           <span>Źródła i dalsza lektura</span>
           {sources.map((source) => (

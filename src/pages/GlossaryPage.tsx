@@ -44,9 +44,9 @@ const GlossaryPage = () => {
         {glossary.find((c) => c.id === activeId)?.description ?? ""}
       </p>
       <GlossaryGrid activeCategoryId={activeId} query={query} />
-      {activeCategory?.sources && (
+      {activeCategory?.sources?.length ? (
         <ContentSources sources={activeCategory.sources} />
-      )}
+      ) : null}
     </section>
   );
 };

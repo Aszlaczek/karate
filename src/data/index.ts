@@ -6,6 +6,7 @@ import siteJson from "../content/site.json";
 import order from "../content/techniques/_order.json";
 import type {
   BeltId,
+  ContentSource,
   DojoKunEntry,
   GlossaryCategory,
   GlossaryCategorySource,
@@ -43,19 +44,28 @@ const toMediaItems = (id: string, media: MediaSource[] = []): MediaItem[] =>
     ...(item.caption ? { caption: item.caption } : {}),
   }));
 
-const mapRequirementItem = (item: { type: string; id?: string; text?: string }): RequirementItem =>
+const mapRequirementItem = (item: {
+  type: string;
+  id?: string;
+  text?: string;
+}): RequirementItem =>
   item.type === "technique" && item.id !== undefined
     ? { type: "technique", id: item.id }
     : item.type === "glossary" && item.id !== undefined
       ? { type: "glossary", id: item.id }
       : { type: "text", text: item.text ?? "" };
 
-export const levels: Level[] = (levelsJson as unknown as Level[]).map((level) => ({
-  ...level,
-  belt: level.belt as BeltId,
-  fights: level.fights ?? null,
-  groups: level.groups.map((group) => ({ ...group, items: group.items.map(mapRequirementItem) })),
-}));
+export const levels: Level[] = (levelsJson as unknown as Level[]).map(
+  (level) => ({
+    ...level,
+    belt: level.belt as BeltId,
+    fights: level.fights ?? null,
+    groups: level.groups.map((group) => ({
+      ...group,
+      items: group.items.map(mapRequirementItem),
+    })),
+  }),
+);
 
 const levelNumbers = (type: "technique" | "glossary") => {
   const map = new Map<string, number[]>();
@@ -87,23 +97,33 @@ export const techniques: Technique[] = (order as string[]).map((id) => {
   };
 });
 
-export const glossary: GlossaryCategory[] = (glossaryJson as GlossaryCategorySource[]).map(
-  (category) => ({
-    ...category,
-    entries: category.entries.map((entry) => ({
-      ...entry,
-      levels: glossaryLevels.get(entry.id) ?? [],
-      media: toMediaItems(entry.id, entry.media),
-      knowledge: entry.knowledge ?? null,
-    })),
-  }),
-);
+export const glossary: GlossaryCategory[] = (
+  glossaryJson as GlossaryCategorySource[]
+).map((category) => ({
+  ...category,
+  entries: category.entries.map((entry) => ({
+    ...entry,
+    levels: glossaryLevels.get(entry.id) ?? [],
+    media: toMediaItems(entry.id, entry.media),
+    knowledge: entry.knowledge ?? null,
+  })),
+}));
 
 export const dojoKun: DojoKunEntry[] = dojoKunJson as DojoKunEntry[];
 
-export const guides: Guide[] = learningJson.guides as Guide[];
-export const karateHistory: (KnowledgeEntry & { period: string })[] = learningJson.timeline;
-export const karateFacts: KnowledgeEntry[] = learningJson.facts;
+/** Treść może mieć `"sources": null` / brak listy — wystawiamy zawsze tablicę. */
+const withSources = <T extends { sources: ContentSource[] | null }>(
+  entry: T,
+): Omit<T, "sources"> & { sources: ContentSource[] } => ({
+  ...entry,
+  sources: entry.sources ?? [],
+});
+
+export const guides: Guide[] = learningJson.guides.map(withSources);
+export const karateHistory: (KnowledgeEntry & { period: string })[] =
+  learningJson.timeline.map(withSources);
+export const karateFacts: KnowledgeEntry[] =
+  learningJson.facts.map(withSources);
 export const feedbackConfig = learningJson.feedback;
 export const heroImage = siteJson.heroImage;
 
@@ -117,9 +137,18 @@ export const BELT_NAMES: Record<BeltId, string> = {
   black: "Czarny",
 };
 
-export const CATEGORIES = ["Wszystkie", "Uderzenia", "Kopnięcia", "Bloki", "Pozycje", "Kumite", "Kata"] as const;
+export const CATEGORIES = [
+  "Wszystkie",
+  "Uderzenia",
+  "Kopnięcia",
+  "Bloki",
+  "Pozycje",
+  "Kumite",
+  "Kata",
+] as const;
 
-export const getLevel = (id?: string): Level | undefined => levels.find((level) => level.id === id);
+export const getLevel = (id?: string): Level | undefined =>
+  levels.find((level) => level.id === id);
 
 export const getNeighbourLevels = (order: number) => ({
   prev: levels.find((level) => level.order === order - 1),
@@ -135,7 +164,12 @@ export const getTechniqueById = (id?: string): Technique | undefined =>
 export const getLevelsForTechnique = (technique: Technique): Level[] =>
   levels.filter((level) => technique.levels.includes(level.number));
 
-export const filterTechniques = (items: Technique[], category: string, query: string, levelNumber: number | null): Technique[] =>
+export const filterTechniques = (
+  items: Technique[],
+  category: string,
+  query: string,
+  levelNumber: number | null,
+): Technique[] =>
   items.filter(
     (technique) =>
       (category === "Wszystkie" || technique.category === category) &&
@@ -158,7 +192,9 @@ export const filterStances = (query: string, levelNumber: number | null) => {
     const hasLevel = levelNumber === null || entry.levels.includes(levelNumber);
     const matchesQuery =
       query === "" ||
-      `${entry.term} ${entry.japanese} ${entry.reading} ${entry.description}`.toLowerCase().includes(query.toLowerCase());
+      `${entry.term} ${entry.japanese} ${entry.reading} ${entry.description}`
+        .toLowerCase()
+        .includes(query.toLowerCase());
     return hasLevel && matchesQuery;
   });
 };
@@ -167,7 +203,11 @@ export type AtlasItem =
   | { kind: "technique"; technique: Technique }
   | { kind: "stance"; entry: GlossaryEntry; category: GlossaryCategory };
 
-export const filterAtlas = (category: string, query: string, levelNumber: number | null): AtlasItem[] => {
+export const filterAtlas = (
+  category: string,
+  query: string,
+  levelNumber: number | null,
+): AtlasItem[] => {
   const results: AtlasItem[] = [];
   const stanceCategory = glossary.find((c) => c.id === STANCE_CATEGORY_ID);
 

@@ -149,12 +149,12 @@ export interface Guide {
   equipment: string;
   steps: { title: string; body: string }[];
   note: string;
-  sources?: ContentSource[];
+  sources: ContentSource[];
 }
 
 export interface KnowledgeEntry {
   id: string;
   title: string;
   body: string;
-  sources?: ContentSource[];
+  sources: ContentSource[];
 }
