@@ -5,16 +5,9 @@
   "reading": "hira-ken mawaszi-uczi",
   "category": "Uderzenia",
   "description": "Uderzenie płaską pięścią po okrężnym torze (mawashi).",
-  "tags": [
-    "Hira-ken",
-    "Mawashi",
-    "Uchi"
-  ],
+  "tags": ["Hira-ken", "Mawashi", "Uchi"],
   "focus": "Tor okrężny",
-  "aliases": [
-    "Hira-ken mawashi-uchi",
-    "Hira ken mawashi uchi"
-  ],
+  "aliases": ["Hira-ken mawashi-uchi", "Hira ken mawashi uchi"],
   "image": null,
   "media": [
     {
@@ -28,16 +21,6 @@
       "alt": "Hira-ken mawashi-uchi: widok z przodu 2. Nagranie z dojo."
     },
     {
-      "source": "hira-ken-mawashi-uchi-f1b.mp4",
-      "label": "Hira-ken mawashi-uchi (uchi) — ujęcie",
-      "alt": "Hira-ken mawashi-uchi (uchi): ujęcie. Nagranie z dojo."
-    },
-    {
-      "source": "hiraken-mawashi-uchi-f2b.mp4",
-      "label": "Hira-ken mawashi-uchi (uchi) — ujęcie",
-      "alt": "Hira-ken mawashi-uchi (uchi): ujęcie. Nagranie z dojo."
-    },
-    {
       "source": "hira-ken-mawashi-s1.mp4",
       "label": "Hira-ken mawashi-uchi — widok z boku 1",
       "alt": "Hira-ken mawashi-uchi: widok z boku 1. Nagranie z dojo."
@@ -46,16 +29,6 @@
       "source": "hira-ken-mawashi-s2.mp4",
       "label": "Hira-ken mawashi-uchi — widok z boku 2",
       "alt": "Hira-ken mawashi-uchi: widok z boku 2. Nagranie z dojo."
-    },
-    {
-      "source": "hira-ken-mawashi-uchi-s1b.mp4",
-      "label": "Hira-ken mawashi-uchi (uchi) — ujęcie",
-      "alt": "Hira-ken mawashi-uchi (uchi): ujęcie. Nagranie z dojo."
-    },
-    {
-      "source": "hira-ken-mawashi-uchi-s2b.mp4",
-      "label": "Hira-ken mawashi-uchi (uchi) — ujęcie",
-      "alt": "Hira-ken mawashi-uchi (uchi): ujęcie. Nagranie z dojo."
     }
   ],
   "knowledge": {

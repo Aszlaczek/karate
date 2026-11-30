@@ -42,6 +42,8 @@ const mediaSource = /^[a-z0-9][a-z0-9._-]*\.mp4$/;
 
 const mediaKey = /^[a-z0-9][a-z0-9._-]*\/video\/[a-z0-9][a-z0-9._-]*\.mp4$/;
 
+const ZONES = ["jodan", "chudan", "gedan", "migi", "hidari"];
+
 const expectValidMedia = (id: string, media: MediaSource[]) => {
   const sources = media.map((item) => item.source);
   expect(new Set(sources).size).toBe(sources.length);
@@ -50,8 +52,10 @@ const expectValidMedia = (id: string, media: MediaSource[]) => {
     expect(item.source, `${id}: source bez ścieżki`).not.toContain("/");
     expect(item.label, `${id}: label`).toBeTruthy();
     expect(item.alt, `${id}: alt`).toBeTruthy();
-    expect(item, `${id}: brak pola zone`).not.toHaveProperty("zone");
-    if (item.key !== undefined) expect(item.key, `${id}: key`).toMatch(mediaKey);
+    if (item.zone !== undefined)
+      expect(ZONES, `${id}: zone`).toContain(item.zone);
+    if (item.key !== undefined)
+      expect(item.key, `${id}: key`).toMatch(mediaKey);
   }
 };
 
@@ -83,7 +87,7 @@ describe("jedno źródło treści", () => {
     );
     expect(categories).toHaveLength(8);
     expect(new Set(categoryIds).size).toBe(categoryIds.length);
-    expect(entryIds).toHaveLength(67);
+    expect(entryIds).toHaveLength(70);
     expect(new Set(entryIds).size).toBe(entryIds.length);
   });
 
@@ -153,6 +157,99 @@ describe("dane w aplikacji", () => {
     const [conventional] = toMediaItems("wlasciciel", [item]);
     expect(conventional.src).toBe(`${base}wlasciciel/video/x-f1.mp4`);
     expect(conventional.poster).toBe(`${base}wlasciciel/poster/x-f1.jpg`);
+  });
+
+  it("strefa jest jawnym wymiarem, a nie grupą w galerii", () => {
+    const item = { source: "x-f1.mp4", label: "X", alt: "X" };
+
+    const [inherited] = toMediaItems("wlasciciel", [item], "jodan");
+    expect(inherited.zone).toBe("jodan");
+
+    const [override] = toMediaItems(
+      "wlasciciel",
+      [{ ...item, zone: "gedan" }],
+      "jodan",
+    );
+    expect(override.zone).toBe("gedan");
+
+    const [none] = toMediaItems("wlasciciel", [item]);
+    expect(none).not.toHaveProperty("zone");
+  });
+
+  it("klucz key i strefa działają niezależnie", () => {
+    const base = readJson("../../content/site.json").mediaBaseUrl.replace(
+      /\/?$/,
+      "/",
+    );
+    const [item] = toMediaItems("wlasciciel", [
+      {
+        source: "x-f1.mp4",
+        key: "inna-technika/video/x-f1.mp4",
+        label: "X",
+        alt: "X",
+        zone: "gedan",
+      },
+    ]);
+    expect(item.src).toBe(`${base}inna-technika/video/x-f1.mp4`);
+    expect(item.poster).toBe(`${base}inna-technika/poster/x-f1.jpg`);
+    expect(item.zone).toBe("gedan");
+  });
+
+  it("strefy technik są spójne i poprawnie wyliczane", () => {
+    for (const t of techniqueSources) {
+      const media = t.media ?? [];
+      if (t.zone !== undefined)
+        expect(ZONES, `${t.id}: zone`).toContain(t.zone);
+
+      for (const m of media) {
+        if (m.zone !== undefined && t.zone !== undefined)
+          expect(m.zone, `${t.id}/${m.source}: sprzeczna strefa`).toBe(t.zone);
+      }
+
+      const effective = media.map((m) => m.zone ?? t.zone).filter(Boolean);
+      if (new Set(effective).size > 1) {
+        expect(
+          t.zone,
+          `${t.id}: technique.zone w wielopoziomowej technice`,
+        ).toBeUndefined();
+        for (const m of media)
+          expect(
+            m.zone,
+            `${t.id}/${m.source}: brak jawnej strefy`,
+          ).toBeDefined();
+      }
+    }
+
+    const seikenJodan = getTechniqueById("seiken-jodan-uke");
+    expect(seikenJodan?.zone).toBe("jodan");
+    expect(seikenJodan?.zones).toEqual(["jodan"]);
+    expect(seikenJodan?.media.every((m) => m.zone === "jodan")).toBe(true);
+
+    const seikenTsuki = getTechniqueById("seiken-tsuki");
+    expect(seikenTsuki?.zone).toBeUndefined();
+    expect(seikenTsuki?.zones).toEqual(["jodan", "chudan", "gedan"]);
+
+    const maeChudan = getTechniqueById("mae-geri-chudan");
+    expect(maeChudan?.zone).toBe("chudan");
+    expect(maeChudan?.zones).toEqual(["chudan"]);
+
+    const seikenAgo = getTechniqueById("seiken-ago-uchi");
+    expect(seikenAgo?.zone).toBeUndefined();
+    expect(seikenAgo?.zones).toEqual([]);
+  });
+
+  it("wyszukiwanie rozumie strefę techniki", () => {
+    const ids = (query: string) =>
+      filterTechniques(techniques, "Wszystkie", query, null).map((t) => t.id);
+
+    expect(ids("jodan")).toContain("seiken-jodan-uke");
+    expect(ids("jodan")).toContain("seiken-tsuki");
+    expect(ids("jōdan")).toContain("seiken-jodan-uke");
+    expect(ids("górna")).toContain("seiken-jodan-uke");
+    expect(ids("chudan")).toContain("mae-geri-chudan");
+    expect(ids("środkowa")).toContain("mae-geri-chudan");
+    expect(ids("gedan")).toContain("seiken-gedan-barai");
+    expect(ids("dolna")).toContain("seiken-gedan-barai");
   });
 
   it("poziomy są wyliczane z levels.json", () => {

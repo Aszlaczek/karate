@@ -19,7 +19,11 @@ import type {
   RequirementItem,
   Technique,
   TechniqueSource,
+  Zone,
 } from "./types";
+import { sortZones, ZONE_ALIASES } from "./zones";
+
+export { ZONES, ZONE_LABELS, ZONE_ALIASES, zoneLabel, isZone, sortZones } from "./zones";
 
 const techniqueModules = import.meta.glob<TechniqueSource>(
   ["../content/techniques/*.json", "!../content/techniques/_order.json"],
@@ -42,13 +46,18 @@ const posterKey = (id: string, item: MediaSource) =>
     ? item.key.replace("/video/", "/poster/").replace(/\.mp4$/i, ".jpg")
     : `${id}/poster/${stem(item.source)}.jpg`;
 
-export const toMediaItems = (id: string, media: MediaSource[] = []): MediaItem[] =>
+export const toMediaItems = (
+  id: string,
+  media: MediaSource[] = [],
+  defaultZone?: Zone,
+): MediaItem[] =>
   media.map((item) => ({
     type: "video" as const,
     src: `${mediaBaseUrl}${videoKey(id, item)}`,
     poster: `${mediaBaseUrl}${posterKey(id, item)}`,
     label: item.label,
     alt: item.alt,
+    ...((item.zone ?? defaultZone) ? { zone: item.zone ?? defaultZone } : {}),
     ...(item.caption ? { caption: item.caption } : {}),
   }));
 
@@ -97,11 +106,17 @@ const glossaryLevels = levelNumbers("glossary");
 export const techniques: Technique[] = (order as string[]).map((id) => {
   const source = techniqueModules[`../content/techniques/${id}.json`];
   if (!source) throw new Error(`Brak pliku src/content/techniques/${id}.json`);
+  const media = toMediaItems(source.id, source.media, source.zone);
   return {
     ...source,
     image: source.image ?? null,
     levels: techniqueLevels.get(source.id) ?? [],
-    media: toMediaItems(source.id, source.media),
+    media,
+    zones: sortZones(
+      [...media.map((item) => item.zone), source.zone].filter(
+        (zone): zone is Zone => zone !== undefined,
+      ),
+    ),
   };
 });
 
@@ -182,7 +197,9 @@ export const filterTechniques = (
     (technique) =>
       (category === "Wszystkie" || technique.category === category) &&
       (levelNumber === null || technique.levels.includes(levelNumber)) &&
-      `${technique.name} ${technique.japanese} ${technique.reading} ${technique.description} ${technique.aliases.join(" ")}`
+      `${technique.name} ${technique.japanese} ${technique.reading} ${technique.description} ${technique.aliases.join(" ")} ${technique.zones
+        .map((zone) => ZONE_ALIASES[zone])
+        .join(" ")}`
         .toLowerCase()
         .includes(query.toLowerCase()),
   );

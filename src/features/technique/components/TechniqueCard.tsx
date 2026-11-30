@@ -1,6 +1,7 @@
 import { useModals } from "@/store/modalStore";
 import { getLevelsForTechnique } from "@/data";
 import { getMediaThumbnail, isFirstMediaVideo } from "./media";
+import { ZONE_LABELS } from "@/data/zones";
 import TechniqueIllustration from "./TechniqueIllustration";
 import CardThumbnail from "@/features/shared/components/CardThumbnail";
 import Icon from "@/components/ui/Icon";
@@ -51,6 +52,13 @@ export default function TechniqueCard({ technique, index }: TechniqueCardProps) 
           <span>Klucz:</span>
           <strong>{technique.focus}</strong>
         </div>
+        {technique.zones.length > 0 && (
+          <div className="tech-zones" aria-label="Poziomy techniki">
+            {technique.zones.map((zone) => (
+              <span key={zone} className={`tech-zone tech-zone-${zone}`}>{ZONE_LABELS[zone]}</span>
+            ))}
+          </div>
+        )}
         <div className="tech-levels">
           {getLevelsForTechnique(technique).map((level) => (
             <span key={level.id}>{level.kyu}</span>

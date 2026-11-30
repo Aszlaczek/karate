@@ -299,6 +299,24 @@
   opacity: 0.55;
 }
 
+.tech-zones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding-top: 12px;
+}
+
+.tech-zones span {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 4px 7px;
+  text-transform: uppercase;
+}
+
 .tech-levels {
   display: flex;
   flex-wrap: wrap;

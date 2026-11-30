@@ -253,6 +253,61 @@
           }
         ]
       },
+
+      {
+        "id": "kumite-kamae",
+        "term": "Kumite kame",
+        "japanese": "前屈立ち",
+        "reading": "kumite kamajte",
+        "description": "Pozycja walki",
+        "image": "/images/glossary/stances/kumite.svg",
+        "related": ["kumite"],
+        "knowledge": {
+          "translation": "Pozycja gotowości do walki.",
+          "nameParts": [
+            {
+              "term": "Kumite",
+              "polish": "walka"
+            },
+            {
+              "term": "kamae",
+              "polish": "pozycja gotowości. "
+            },
+            {
+              "term": "migi",
+              "polish": "Strona prawa"
+            },
+            {
+              "term": "hidari",
+              "polish": "Strona lewa"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Charakter postawy",
+              "body": "Noga z przodu ugięta."
+            },
+            {
+              "title": "Ustawienie i kontrola",
+              "body": "Ugnij przednie kolano zgodnie z kierunkiem palców. Zachowaj boczny odstęp stóp i kontrolę tylnej nogi, zamiast stawać na jednej linii."
+            }
+          ]
+        },
+        "media": [
+          {
+            "source": "kumite-kamae-migi-f1.mp4",
+            "label": "Zenkutsu dachi — ujęcie dodatkowe 1",
+            "alt": "Zenkutsu dachi: ujęcie dodatkowe 1. Nagranie z dojo.",
+            "zone": "migi"
+          },
+          {
+            "source": "kumite-kamae-hidari-f1.mp4",
+            "label": "Zenkutsu dachi — widok z przodu 1",
+            "alt": "Zenkutsu dachi: widok z przodu 1. Nagranie z dojo.",
+            "zone": "hidari"
+          }
+        ]
+      },
       {
         "id": "zenkutsu-dachi",
         "term": "Zenkutsu dachi",
@@ -1106,6 +1161,24 @@
         "japanese": "止め",
         "reading": "jame",
         "description": "Komenda zatrzymania działania; przerwij ruch i oczekuj dalszych poleceń.",
+        "image": null,
+        "related": []
+      },
+      {
+        "id": "migi",
+        "term": "Migi - prawo",
+        "japanese": "右",
+        "reading": "migi",
+        "description": "Komenda oznaczająca stronę prawą.",
+        "image": null,
+        "related": []
+      },
+      {
+        "id": "hidari",
+        "term": "Hidari - lewo",
+        "japanese": "左",
+        "reading": "hidari",
+        "description": "Komenda oznaczająca stronę lewą.",
         "image": null,
         "related": []
       }

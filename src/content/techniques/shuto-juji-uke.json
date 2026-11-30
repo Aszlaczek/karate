@@ -5,38 +5,52 @@
   "reading": "szuto dzudzi-uke",
   "category": "Bloki",
   "description": "Blok skrzyżowanymi krawędziami dłoni (jōdan, gedan).",
-  "tags": [
-    "Shūto",
-    "Jūji",
-    "Uke"
-  ],
+  "tags": ["Shūto", "Jūji", "Uke"],
   "focus": "Moment skrzyżowania",
-  "aliases": [
-    "Shūto jūji-uke",
-    "Shuto juji-uke",
-    "Shuto juji uke"
-  ],
+  "aliases": ["Shūto jūji-uke", "Shuto juji-uke", "Shuto juji uke"],
   "image": null,
   "media": [
     {
       "source": "shuto-juji-uke-gedan-f1.mp4",
       "label": "Shūto jūji-uke (jūji) — widok z przodu 1",
-      "alt": "Shūto jūji-uke (jūji): widok z przodu 1. Nagranie z dojo."
+      "alt": "Shūto jūji-uke (jūji): widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "shuto-juji-uke-gedan-f2.mp4",
       "label": "Shūto jūji-uke (jūji) — widok z przodu 2",
-      "alt": "Shūto jūji-uke (jūji): widok z przodu 2. Nagranie z dojo."
+      "alt": "Shūto jūji-uke (jūji): widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "shuto-juji-uke-gedan-s1.mp4",
       "label": "Shūto jūji-uke (jūji) — widok z boku 1",
-      "alt": "Shūto jūji-uke (jūji): widok z boku 1. Nagranie z dojo."
+      "alt": "Shūto jūji-uke (jūji): widok z boku 1. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "shuto-juji-uke-gedan-s2.mp4",
       "label": "Shūto jūji-uke (jūji) — widok z boku 2",
-      "alt": "Shūto jūji-uke (jūji): widok z boku 2. Nagranie z dojo."
+      "alt": "Shūto jūji-uke (jūji): widok z boku 2. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
+      "source": "shuto-juji-uke-jodan-f1.mp4",
+      "label": "Shūto jūji-uke (jūji) — widok z przodu 1",
+      "alt": "Shūto jūji-uke (jūji): widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shuto-juji-uke-jodan-f2.mp4",
+      "label": "Shūto jūji-uke (jūji) — widok z przodu 2",
+      "alt": "Shūto jūji-uke (jūji): widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "shuto-juji-uke-jodan-s1.mp4",
+      "label": "Shūto jūji-uke (jūji) — widok z boku 1",
+      "alt": "Shūto jūji-uke (jūji): widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
     }
   ],
   "knowledge": {

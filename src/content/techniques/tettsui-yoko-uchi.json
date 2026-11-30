@@ -5,46 +5,28 @@
   "reading": "tecuj joko-uczi",
   "category": "Uderzenia",
   "description": "Boczne uderzenie dolną krawędzią pięści (jōdan, chūdan, gedan). Ruch po łuku z zewnątrz do wewnątrz.",
-  "tags": [
-    "Tettsui",
-    "Yoko",
-    "Uchi"
-  ],
+  "tags": ["Tettsui", "Yoko", "Uchi"],
   "focus": "Łuk z zewnątrz do wewnątrz",
-  "aliases": [
-    "Tettsui yoko-uchi"
-  ],
+  "aliases": ["Tettsui yoko-uchi"],
   "image": null,
   "media": [
     {
-      "source": "tettsui-mae-yoko-uchi-jodan-f1.mp4",
-      "label": "Tettsui yoko-uchi (uchi) — widok z przodu 1",
-      "alt": "Tettsui yoko-uchi (uchi): widok z przodu 1. Nagranie z dojo."
-    },
-    {
       "source": "tettsui-yoko-uchi-chudan-f1.mp4",
       "label": "Tettsui yoko-uchi (uchi) — widok z przodu 1",
-      "alt": "Tettsui yoko-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+      "alt": "Tettsui yoko-uchi (uchi): widok z przodu 1. Nagranie z dojo.",
+      "zone": "chudan"
     },
     {
       "source": "tettsui-yoko-uchi-gedan-f1.mp4",
       "label": "Tettsui yoko-uchi (uchi) — widok z przodu 1",
-      "alt": "Tettsui yoko-uchi (uchi): widok z przodu 1. Nagranie z dojo."
+      "alt": "Tettsui yoko-uchi (uchi): widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "tettsui-yoko-uchi-jodan-f1.mp4",
       "label": "Tettsui yoko-uchi (uchi) — widok z przodu 1",
-      "alt": "Tettsui yoko-uchi (uchi): widok z przodu 1. Nagranie z dojo."
-    },
-    {
-      "source": "tettsui-mae-yoko-uchi-jodan-s1.mp4",
-      "label": "Tettsui yoko-uchi (uchi) — widok z boku 1",
-      "alt": "Tettsui yoko-uchi (uchi): widok z boku 1. Nagranie z dojo."
-    },
-    {
-      "source": "tettsui-mae-yoko-uchi-jodan-s2.mp4",
-      "label": "Tettsui yoko-uchi (uchi) — widok z boku 2",
-      "alt": "Tettsui yoko-uchi (uchi): widok z boku 2. Nagranie z dojo."
+      "alt": "Tettsui yoko-uchi (uchi): widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
     }
   ],
   "knowledge": {

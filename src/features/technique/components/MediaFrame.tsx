@@ -6,12 +6,16 @@ interface MediaFrameProps {
   title: string;
   controls?: boolean;
   frameClassName?: string;
+  /** Czytniki ekranu: poziom techniki (jōdan/chūdan/gedan). */
+  zoneLabel?: string;
 }
 
 /** Wspólny renderer jednego materiału: YouTube, plik wideo albo zdjęcie. */
-const MediaFrame = ({ item, title, controls = true, frameClassName = "" }: MediaFrameProps) => {
+const MediaFrame = ({ item, title, controls = true, frameClassName = "", zoneLabel }: MediaFrameProps) => {
   const frame = `technique-media-frame ${frameClassName}`.trim();
   const youtube = item.type === "video" ? youtubeId(item.src) : null;
+  const zoneSuffix = zoneLabel ? ` — poziom ${zoneLabel}` : "";
+  const labelFor = (fallback: string) => `${item.alt ?? item.caption ?? fallback}${zoneSuffix}`;
 
   if (youtube) {
     return (
@@ -19,7 +23,7 @@ const MediaFrame = ({ item, title, controls = true, frameClassName = "" }: Media
         <iframe
           className="technique-media"
           src={`https://www.youtube.com/embed/${youtube}`}
-          title={item.alt ?? item.caption ?? `Wideo: ${title}`}
+          title={labelFor(`Wideo: ${title}`)}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
         />
@@ -33,7 +37,7 @@ const MediaFrame = ({ item, title, controls = true, frameClassName = "" }: Media
         <img
           className="technique-media"
           src={resolveMediaSrc(item.src)}
-          alt={item.alt ?? item.caption ?? title}
+          alt={labelFor(title)}
           loading="lazy"
           decoding="async"
         />
@@ -50,7 +54,7 @@ const MediaFrame = ({ item, title, controls = true, frameClassName = "" }: Media
         controls={controls}
         preload="metadata"
         playsInline
-        aria-label={item.alt ?? item.caption ?? `Wideo: ${title}`}
+        aria-label={labelFor(`Wideo: ${title}`)}
       />
     </div>
   );

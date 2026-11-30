@@ -55,6 +55,7 @@ Jeden plik `src/content/techniques/<id>.json`:
   "focus": "Kolano i wyprost",
   "aliases": ["Mae-geri chudan"],
   "image": null,
+  "zone": "chudan",
   "media": [
     {
       "source": "mae-geri-kakato-chudan-f1.mp4",
@@ -73,6 +74,11 @@ Jeden plik `src/content/techniques/<id>.json`:
 - `source` to **tylko nazwa pliku** — URL-e wylicza `src/data/index.ts`.
 - `image` to opcjonalne lokalne zdjęcie główne; gdy go nie ma, kafelek używa postera pierwszego filmu.
 - `levels` **nie jest zapisywane** — wynika z `levels.json`.
+- `zone` to opcjonalny poziom `jodan` / `chudan` / `gedan` (UI: Jōdan / Chūdan / Gedan).
+  - **poziom w technice**, gdy definiuje technikę (`seiken-jodan-uke`, `mae-geri-chudan`);
+  - **poziom w klipie** (`media[].zone`), gdy technika jest parametryzowana poziomem (`seiken-tsuki`, `shotei-uchi`);
+  - efektywny poziom klipu = `media.zone ?? zone`; w technice wielopoziomowej każdy klip ma jawne `zone`, a technika nie ma `zone`;
+  - poziom jest **metadaną**, nie nagłówkiem sekcji; galeria pozostaje płaska, przy więcej niż jednym poziomie dokłada wyłącznie chipy „Jōdan / Chūdan / Gedan” (domyślnie pierwszy dostępny poziom, bez „Wszystkie poziomy”), badge i aria-label; filmy i zdjęcia są razem, bez filtrów „Wszystkie / Filmy / Zdjęcia”.
 - Nową technikę dopisz do `_order.json` i, jeśli ma być na egzaminie, do `levels.json`.
 
 ### Słownik
@@ -103,7 +109,7 @@ Filmy leżą w publicznym buckecie R2. Klucze wynikają z ID i nazwy pliku:
 
 - **Wymiana filmu:** R2 → bucket → ścieżka → Upload → nadpisz tę samą nazwę. Kod i JSON się nie zmieniają.
 - **Nowy film:** wgraj plik i dopisz pozycję do `media` w JSON.
-- **Przeniesienie filmu do innej techniki:** przenieś wpis `media`; jeśli plik w R2 nadal leży przy starej technice, dopisz `"key": "<stara-technika>/video/<nazwa>.mp4"` (poster bierze się z `…/poster/`). Filmy są jedną płaską listą — brak podziału na strefy.
+- **Przeniesienie filmu do innej techniki:** przenieś wpis `media`; jeśli plik w R2 nadal leży przy starej technice, dopisz `"key": "<stara-technika>/video/<nazwa>.mp4"` (poster bierze się z `…/poster/`). Filmy są jedną płaską listą — brak podziału na strefy jako nagłówki; poziom (`zone`) jest metadaną klipu, sprawdź go przy przenoszeniu.
 - Inwentarz wszystkich filmów: [docs/media-inventory.md](docs/media-inventory.md).
 - **Poster:** wgraj `<ta sama nazwa>.jpg` do `poster/`.
 - **Usunięcie:** usuń obiekt w R2 i pozycję z JSON.

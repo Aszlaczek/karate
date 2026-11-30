@@ -1,16 +1,9 @@
 import { useMemo, useRef, useState, type KeyboardEvent } from "react";
-import type { MediaItem, MediaKind } from "@/data/types";
+import type { MediaItem, Zone } from "@/data/types";
+import { ZONES, ZONE_LABELS } from "@/data/zones";
 import Icon from "@/components/ui/Icon";
 import MediaFrame from "./MediaFrame";
 import { resolveMediaSrc } from "./media";
-
-type MediaFilter = "all" | MediaKind;
-
-const FILTERS: { value: MediaFilter; label: string }[] = [
-  { value: "all", label: "Wszystkie" },
-  { value: "video", label: "Filmy" },
-  { value: "image", label: "Zdjęcia" },
-];
 
 interface MediaGalleryProps {
   items: MediaItem[];
@@ -18,28 +11,36 @@ interface MediaGalleryProps {
   className?: string;
 }
 
-/** Galeria ujęć techniki, postawy lub hasła — płaska lista, bez podziału na strefy. */
+/** Galeria ujęć techniki, postawy lub hasła — płaska lista, bez podziału na sekcje. */
 const MediaGallery = ({ items, title, className = "" }: MediaGalleryProps) => {
-  const [filter, setFilter] = useState<MediaFilter>("all");
+  const [selectedZone, setSelectedZone] = useState<Zone | null>(null);
   const [activeSrc, setActiveSrc] = useState(items[0]?.src ?? "");
   const thumbsRef = useRef(new Map<number, HTMLButtonElement>());
 
-  const availableFilters = useMemo(() => {
-    const kinds = new Set(items.map((item) => item.type));
-    return FILTERS.filter(({ value }) => value === "all" || kinds.has(value));
-  }, [items]);
+  const availableZones = useMemo(
+    () => ZONES.filter((zone) => items.some((item) => item.zone === zone)),
+    [items],
+  );
+
+  // Filtr poziomu jest aktywny tylko w technice wielopoziomowej. Brak „Wszystkie poziomy”.
+  const effectiveZone: Zone | null =
+    selectedZone && availableZones.includes(selectedZone)
+      ? selectedZone
+      : availableZones.length > 1
+        ? availableZones[0]
+        : null;
 
   const visible = useMemo(
-    () => (filter === "all" ? items : items.filter((item) => item.type === filter)),
-    [items, filter],
+    () => (effectiveZone ? items.filter((item) => item.zone === effectiveZone) : items),
+    [items, effectiveZone],
   );
 
   const activeIndex = Math.max(0, visible.findIndex((item) => item.src === activeSrc));
-  const active = visible[activeIndex] ?? items[0];
+  const active = visible[activeIndex];
 
-  const changeFilter = (next: MediaFilter) => {
-    setFilter(next);
-    const nextVisible = next === "all" ? items : items.filter((item) => item.type === next);
+  const applyZone = (next: Zone) => {
+    setSelectedZone(next);
+    const nextVisible = items.filter((item) => item.zone === next);
     setActiveSrc(nextVisible[0]?.src ?? "");
   };
 
@@ -57,29 +58,37 @@ const MediaGallery = ({ items, title, className = "" }: MediaGalleryProps) => {
     selectThumb((activeIndex + step + visible.length) % visible.length);
   };
 
-  if (!active) return null;
-
   return (
     <div className={`media-gallery ${className}`.trim()}>
-      <div className="media-gallery-stage">
-        <MediaFrame item={active} title={title} frameClassName="media-gallery-frame" />
-        <span className="media-gallery-counter">
-          {activeIndex + 1} / {visible.length}
-        </span>
-        {active.caption && <p className="media-gallery-caption">{active.caption}</p>}
-      </div>
+      {active ? (
+        <div className="media-gallery-stage">
+          <MediaFrame
+            item={active}
+            title={title}
+            frameClassName="media-gallery-frame"
+            zoneLabel={active.zone ? ZONE_LABELS[active.zone] : undefined}
+          />
+          {active.zone && <span className="media-gallery-zone-label">{ZONE_LABELS[active.zone]}</span>}
+          <span className="media-gallery-counter">
+            {activeIndex + 1} / {visible.length}
+          </span>
+          {active.caption && <p className="media-gallery-caption">{active.caption}</p>}
+        </div>
+      ) : (
+        <p className="media-gallery-empty" role="status">Brak ujęć dla wybranego poziomu.</p>
+      )}
       <div className="media-gallery-controls">
-        {availableFilters.length > 1 && (
-          <div className="media-gallery-filters" role="group" aria-label="Rodzaj materiału">
-            {availableFilters.map(({ value, label }) => (
+        {availableZones.length > 1 && (
+          <div className="media-gallery-filters" role="group" aria-label="Poziom techniki">
+            {availableZones.map((zone) => (
               <button
-                key={value}
+                key={zone}
                 type="button"
                 className="media-gallery-filter"
-                aria-pressed={filter === value}
-                onClick={() => changeFilter(value)}
+                aria-pressed={effectiveZone === zone}
+                onClick={() => applyZone(zone)}
               >
-                {label}
+                {ZONE_LABELS[zone]}
               </button>
             ))}
           </div>
@@ -92,6 +101,7 @@ const MediaGallery = ({ items, title, className = "" }: MediaGalleryProps) => {
         >
           {visible.map((item, index) => {
             const thumb = item.type === "image" ? item.src : item.poster;
+            const kindLabel = item.type === "video" ? "film" : "zdjęcie";
             return (
               <button
                 key={item.src}
@@ -102,7 +112,7 @@ const MediaGallery = ({ items, title, className = "" }: MediaGalleryProps) => {
                 }}
                 className={`media-gallery-thumb${index === activeIndex ? " is-active" : ""}`}
                 aria-pressed={index === activeIndex}
-                aria-label={`${item.label} — ${item.type === "video" ? "film" : "zdjęcie"}`}
+                aria-label={`${item.label} — ${kindLabel}${item.zone ? `, poziom ${ZONE_LABELS[item.zone]}` : ""}`}
                 onClick={() => setActiveSrc(item.src)}
               >
                 <span className="media-gallery-thumb-media">
@@ -114,6 +124,7 @@ const MediaGallery = ({ items, title, className = "" }: MediaGalleryProps) => {
                   <span className={`media-gallery-type-badge is-${item.type}`}>
                     {item.type === "video" ? "▶ Film" : "▣ Zdjęcie"}
                   </span>
+                  {item.zone && <span className="media-gallery-zone-badge">{ZONE_LABELS[item.zone]}</span>}
                 </span>
                 <span className="media-gallery-thumb-label">{item.label}</span>
               </button>

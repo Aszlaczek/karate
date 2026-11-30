@@ -11,7 +11,7 @@ describe("TechniqueModal", () => {
     render(<TechniqueModal technique={technique} onClose={onClose} />);
 
     expect(screen.getByRole("dialog", { name: /Szczegóły techniki/ })).toBeInTheDocument();
-    expect(await screen.findByRole("button", { name: "Wszystkie" })).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: "Jōdan" })).toBeInTheDocument();
 
     fireEvent.keyDown(window, { key: "Escape" });
 

@@ -1,6 +1,5 @@
 import { useId } from "react";
-
-type Zone = "jodan" | "chudan" | "gedan";
+import type { Zone } from "@/data/types";
 
 const ZONE_BY_ENTRY: Record<string, Zone> = {
   chudan: "chudan",
