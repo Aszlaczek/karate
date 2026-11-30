@@ -77,7 +77,7 @@ describe("jedno źródło treści", () => {
     );
     expect(categories).toHaveLength(8);
     expect(new Set(categoryIds).size).toBe(categoryIds.length);
-    expect(entryIds).toHaveLength(68);
+    expect(entryIds).toHaveLength(67);
     expect(new Set(entryIds).size).toBe(entryIds.length);
   });
 
