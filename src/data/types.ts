@@ -1,4 +1,11 @@
-export type BeltId = "white" | "orange" | "blue" | "yellow" | "green" | "brown" | "black";
+export type BeltId =
+  | "white"
+  | "orange"
+  | "blue"
+  | "yellow"
+  | "green"
+  | "brown"
+  | "black";
 
 export type RequirementItem =
   | { type: "technique"; id: string }
@@ -99,7 +106,10 @@ export interface GlossaryEntrySource {
   knowledge?: TechniqueKnowledge;
 }
 
-export interface GlossaryEntry extends Omit<GlossaryEntrySource, "media" | "knowledge"> {
+export interface GlossaryEntry extends Omit<
+  GlossaryEntrySource,
+  "media" | "knowledge"
+> {
   levels: number[];
   media: MediaItem[];
   knowledge: TechniqueKnowledge | null;
@@ -113,7 +123,10 @@ export interface GlossaryCategorySource {
   sources?: ContentSource[];
 }
 
-export interface GlossaryCategory extends Omit<GlossaryCategorySource, "entries"> {
+export interface GlossaryCategory extends Omit<
+  GlossaryCategorySource,
+  "entries"
+> {
   entries: GlossaryEntry[];
 }
 
@@ -136,12 +149,12 @@ export interface Guide {
   equipment: string;
   steps: { title: string; body: string }[];
   note: string;
-  sources: ContentSource[];
+  sources: ContentSource[] | null;
 }
 
 export interface KnowledgeEntry {
   id: string;
   title: string;
   body: string;
-  sources: ContentSource[];
+  sources: ContentSource[] | null;
 }
