@@ -787,7 +787,7 @@
         "japanese": "正拳",
         "reading": "seiken",
         "description": "Klasyczna pięść kyokushin: uderzamy dwoma pierwszymi knykci, kciuk dociska palce od strony. Punkt kontaktu to seiken.",
-        "image": "/images/glossary/human-parts/seiken-piesc.jpg",
+        "image": "/images/glossary/human-parts/hands/seiken.svg",
         "related": ["seiken-oi-tsuki"]
       },
       {
@@ -796,7 +796,7 @@
         "japanese": "手刀",
         "reading": "shuto",
         "description": "Boczna krawędź dłoni od małego palca do nadgarstka — broń w technikach shuto uchi i shuto uke.",
-        "image": null,
+        "image": "/images/glossary/human-parts/hands/shuto.svg",
         "related": []
       },
       {
@@ -805,7 +805,7 @@
         "japanese": "貫手",
         "reading": "nukite",
         "description": "Prosto wyprostowane palce tworzące włócznię; w kyokushin najczęściej w wersji dwu- lub czteropalczastej (nihon-/yonhon-nukite).",
-        "image": null,
+        "image": "/images/glossary/human-parts/hands/nukite.svg",
         "related": ["nihon-nukite", "yonhon-nukite-chudan"]
       },
       {
@@ -814,7 +814,7 @@
         "japanese": "平拳",
         "reading": "hiraken",
         "description": "Palce zgięte w ostatnich stawach, knykcie ułożone w jednej płaszczyźnie. Uderzenie płaską powierzchnią pięści.",
-        "image": null,
+        "image": "/images/glossary/human-parts/hands/hiraken.svg",
         "related": ["hira-ken-tsuki"]
       },
       {
@@ -823,7 +823,7 @@
         "japanese": "鉄槌",
         "reading": "tettsui",
         "description": "Uderzenie dolną krawędzią pięści przy zgiętym nadgarstku — młotkowato, z rotacją biodra.",
-        "image": null,
+        "image": "/images/glossary/human-parts/hands/tettsui.svg",
         "related": ["tettsui-oroshi-uchi", "tettsui-komekami-uchi"]
       },
       {
@@ -832,7 +832,7 @@
         "japanese": "裏拳",
         "reading": "uraken",
         "description": "Powierzchnia uderzająca to grzbiet knykci; ruch prowadzony jest łukowo z rotacją przedramienia.",
-        "image": null,
+        "image": "/images/glossary/human-parts/hands/uraken.svg",
         "related": ["uraken-shomen-uchi", "uraken-mawashi-uchi"]
       },
       {
@@ -841,7 +841,7 @@
         "japanese": "拳研",
         "reading": "koken",
         "description": "Zgięty grzbiet nadgarstka używany zarówno w uderzeniach, jak i w blokach (koken-uke).",
-        "image": null,
+        "image": "/images/glossary/human-parts/hands/koken.svg",
         "related": ["koken-uchi", "koken-uke"]
       },
       {
@@ -850,7 +850,7 @@
         "japanese": "背手",
         "reading": "haishu",
         "description": "Wnętrze dłoni skierowane w dół lub w bok; grzbiet dłoni pracuje jako powierzchnia uderzająca.",
-        "image": "/images/glossary/ustawienia-dloni/haishu.jpg",
+        "image": "/images/glossary/human-parts/hands/haishu.svg",
         "related": ["haishu"]
       },
       {
@@ -859,7 +859,7 @@
         "japanese": "掌底",
         "reading": "shotei",
         "description": "Twarda część dłoni przy nasadzie kciuka i palca wskazującego — typowa dla technik shotei-uchi i shotei-uke.",
-        "image": null,
+        "image": "/images/glossary/human-parts/hands/shotei.svg",
         "related": ["shotei-uchi", "shotei-uke"]
       },
       {
@@ -868,7 +868,7 @@
         "japanese": "背刀",
         "reading": "haito",
         "description": "Przeciwległa do shuto krawędź dłoni, prowadzona wzdłuż kciuka; częsta w blokach haito-uke.",
-        "image": "/images/glossary/human-parts/haito.svg",
+        "image": "/images/glossary/human-parts/hands/haito.svg",
         "related": ["chudan-haito-uchi-uke"]
       }
     ]
@@ -876,7 +876,7 @@
   {
     "id": "ustawienia-stopy",
     "name": "Ustawienia stóp",
-    "description": "Powierzchnie stopy używane w kopnięciach i przesunięciach — od pięty po czubki palców.",
+    "description": "Powierzchnie stopy używane w kopnięciach i przesunięciach.",
     "entries": [
       {
         "id": "kakato",
@@ -926,15 +926,6 @@
         "description": "Zewnętrzna krawędź stopy od pięty do małego palca — powierzchnia kontaktu w yoko-geri.",
         "image": "/images/glossary/human-parts/sokuto.svg",
         "related": ["yoko-geri-chudan", "yoko-geri-jodan"]
-      },
-      {
-        "id": "heisoku-ashi",
-        "term": "Czubki palców stopy",
-        "japanese": "閉足",
-        "reading": "heisoku-ashi",
-        "description": "Zwarto ułożone palce stopy; uniesione w kopnięciach frontalnych, by punktem kontaktu zostało śródstopie.",
-        "image": null,
-        "related": ["mae-geri-chudan"]
       }
     ]
   },
@@ -1016,12 +1007,7 @@
         "related": []
       }
     ],
-    "sources": [
-      {
-        "title": "Jasielski Klub Karate Kyokushin — etykieta dojo",
-        "url": "https://www.kyokushin-jaslo.pl/etykieta-dojo/"
-      }
-    ]
+    "sources": null
   },
   {
     "id": "trening-komendy",
@@ -1052,7 +1038,7 @@
         "japanese": "組手",
         "reading": "kumite",
         "description": "Praca z partnerem: od wcześniej ustalonych odpowiedzi po swobodniejsze formy walki.",
-        "image": "/images/glossary/trening-komendy/kumite.jpg",
+        "image": null,
         "related": []
       },
       {
@@ -1123,10 +1109,6 @@
       {
         "title": "Musashi Kyokushin — terminologia",
         "url": "https://musashi.nl/kyokushin-terminologie/"
-      },
-      {
-        "title": "MMAKF — terminologia karate",
-        "url": "https://mmakf.in/shotokan/terminology"
       }
     ]
   },
@@ -1181,15 +1163,6 @@
         "related": []
       }
     ],
-    "sources": [
-      {
-        "title": "Jasielski Klub Karate Kyokushin — słownik",
-        "url": "https://www.kyokushin-jaslo.pl/slownik/"
-      },
-      {
-        "title": "Fisher Karate — nazwy stroju (PDF)",
-        "url": "https://www.fisherkarate.com/pdf/ssdk-terms.pdf"
-      }
-    ]
+    "sources": null
   }
 ]
