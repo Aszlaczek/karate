@@ -8,8 +8,13 @@ import {
   glossary,
   levels,
   techniques,
+  toMediaItems,
 } from "@/data";
-import type { GlossaryCategorySource, TechniqueSource } from "@/data/types";
+import type {
+  GlossaryCategorySource,
+  MediaSource,
+  TechniqueSource,
+} from "@/data/types";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const content = join(here, "../../content");
@@ -35,10 +40,9 @@ const levelSource = readJson("../../content/levels.json") as {
 
 const mediaSource = /^[a-z0-9][a-z0-9._-]*\.mp4$/;
 
-const expectValidMedia = (
-  id: string,
-  media: { source: string; label: string; alt: string }[],
-) => {
+const mediaKey = /^[a-z0-9][a-z0-9._-]*\/video\/[a-z0-9][a-z0-9._-]*\.mp4$/;
+
+const expectValidMedia = (id: string, media: MediaSource[]) => {
   const sources = media.map((item) => item.source);
   expect(new Set(sources).size).toBe(sources.length);
   for (const item of media) {
@@ -46,6 +50,8 @@ const expectValidMedia = (
     expect(item.source, `${id}: source bez ścieżki`).not.toContain("/");
     expect(item.label, `${id}: label`).toBeTruthy();
     expect(item.alt, `${id}: alt`).toBeTruthy();
+    expect(item, `${id}: brak pola zone`).not.toHaveProperty("zone");
+    if (item.key !== undefined) expect(item.key, `${id}: key`).toMatch(mediaKey);
   }
 };
 
@@ -62,7 +68,7 @@ describe("jedno źródło treści", () => {
       expect(technique).not.toHaveProperty("levels");
       expect(technique).not.toHaveProperty("infographic");
       expect(Array.isArray(technique.media)).toBe(true);
-      expectValidMedia(technique.id, technique.media);
+      expectValidMedia(technique.id, technique.media ?? []);
       if (technique.image)
         expect(existsSync(publicFile(technique.image)), technique.image).toBe(
           true,
@@ -128,6 +134,25 @@ describe("dane w aplikacji", () => {
         expect(item.poster).toMatch(/^https:\/\/[^/]+\/.+\/poster\/.+\.jpg$/);
       }
     }
+  });
+
+  it("key wskazuje inny obiekt w R2, poster pochodzi z tej samej ścieżki", () => {
+    const item = { source: "x-f1.mp4", label: "X", alt: "X" };
+    const mediaBaseUrl = readJson("../../content/site.json") as {
+      mediaBaseUrl: string;
+    };
+    const base = mediaBaseUrl.mediaBaseUrl.replace(/\/?$/, "/");
+
+    const [override] = toMediaItems("wlasciciel", [
+      { ...item, key: "inna-technika/video/x-f1.mp4" },
+    ]);
+    expect(override.src).toBe(`${base}inna-technika/video/x-f1.mp4`);
+    expect(override.poster).toBe(`${base}inna-technika/poster/x-f1.jpg`);
+    expect(override).not.toHaveProperty("zone");
+
+    const [conventional] = toMediaItems("wlasciciel", [item]);
+    expect(conventional.src).toBe(`${base}wlasciciel/video/x-f1.mp4`);
+    expect(conventional.poster).toBe(`${base}wlasciciel/poster/x-f1.jpg`);
   });
 
   it("poziomy są wyliczane z levels.json", () => {

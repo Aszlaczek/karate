@@ -59,8 +59,7 @@ Jeden plik `src/content/techniques/<id>.json`:
     {
       "source": "mae-geri-kakato-chudan-f1.mp4",
       "label": "Mae-geri chūdan chūsoku (kakato) — widok z przodu 1",
-      "alt": "Mae-geri chūdan chūsoku: widok z przodu 1. Nagranie z dojo.",
-      "zone": "chudan"
+      "alt": "Mae-geri chūdan chūsoku: widok z przodu 1. Nagranie z dojo."
     }
   ],
   "knowledge": {
@@ -104,6 +103,8 @@ Filmy leżą w publicznym buckecie R2. Klucze wynikają z ID i nazwy pliku:
 
 - **Wymiana filmu:** R2 → bucket → ścieżka → Upload → nadpisz tę samą nazwę. Kod i JSON się nie zmieniają.
 - **Nowy film:** wgraj plik i dopisz pozycję do `media` w JSON.
+- **Przeniesienie filmu do innej techniki:** przenieś wpis `media`; jeśli plik w R2 nadal leży przy starej technice, dopisz `"key": "<stara-technika>/video/<nazwa>.mp4"` (poster bierze się z `…/poster/`). Filmy są jedną płaską listą — brak podziału na strefy.
+- Inwentarz wszystkich filmów: [docs/media-inventory.md](docs/media-inventory.md).
 - **Poster:** wgraj `<ta sama nazwa>.jpg` do `poster/`.
 - **Usunięcie:** usuń obiekt w R2 i pozycję z JSON.
 - Po nadpisaniu wyczyść cache publicznej domeny; przy większej zmianie bezpieczniej zmienić nazwę pliku.

@@ -5,64 +5,70 @@
   "reading": "szotej uke",
   "category": "Bloki",
   "description": "Blok nasadą dłoni w strefach jōdan, chūdan i gedan.",
-  "tags": [
-    "Shōtei",
-    "Uke"
-  ],
+  "tags": ["Shōtei", "Uke"],
   "focus": "Ułożenie nadgarstka",
-  "aliases": [
-    "Shōtei uke",
-    "Shotei uke"
-  ],
+  "aliases": ["Shōtei uke", "Shotei uke"],
   "image": null,
   "media": [
     {
       "source": "shotei-uke-chudan-f1.mp4",
       "label": "Shōtei uke (shōtei) — widok z przodu 1",
-      "alt": "Shōtei uke (shōtei): widok z przodu 1. Nagranie z dojo.",
-      "zone": "chudan"
+      "alt": "Shōtei uke (shōtei): widok z przodu 1. Nagranie z dojo."
     },
     {
       "source": "shotei-uke-chudan-f2.mp4",
       "label": "Shōtei uke (shōtei) — widok z przodu 2",
-      "alt": "Shōtei uke (shōtei): widok z przodu 2. Nagranie z dojo.",
-      "zone": "chudan"
+      "alt": "Shōtei uke (shōtei): widok z przodu 2. Nagranie z dojo."
     },
     {
       "source": "shotei-uke-gedan-f1.mp4",
       "label": "Shōtei uke (shōtei) — widok z przodu 1",
-      "alt": "Shōtei uke (shōtei): widok z przodu 1. Nagranie z dojo.",
-      "zone": "gedan"
+      "alt": "Shōtei uke (shōtei): widok z przodu 1. Nagranie z dojo."
     },
     {
       "source": "shotei-uke-gedan-f2.mp4",
       "label": "Shōtei uke (shōtei) — widok z przodu 2",
-      "alt": "Shōtei uke (shōtei): widok z przodu 2. Nagranie z dojo.",
-      "zone": "gedan"
+      "alt": "Shōtei uke (shōtei): widok z przodu 2. Nagranie z dojo."
     },
     {
       "source": "shote-uke-gedan-s1.mp4",
       "label": "Shōtei uke — widok z boku 1",
-      "alt": "Shōtei uke: widok z boku 1. Nagranie z dojo.",
-      "zone": "gedan"
+      "alt": "Shōtei uke: widok z boku 1. Nagranie z dojo."
     },
     {
       "source": "shotei-uke-chudan-s1.mp4",
       "label": "Shōtei uke (shōtei) — widok z boku 1",
-      "alt": "Shōtei uke (shōtei): widok z boku 1. Nagranie z dojo.",
-      "zone": "chudan"
+      "alt": "Shōtei uke (shōtei): widok z boku 1. Nagranie z dojo."
     },
     {
       "source": "shotei-uke-chudan-s2.mp4",
       "label": "Shōtei uke (shōtei) — widok z boku 2",
-      "alt": "Shōtei uke (shōtei): widok z boku 2. Nagranie z dojo.",
-      "zone": "chudan"
+      "alt": "Shōtei uke (shōtei): widok z boku 2. Nagranie z dojo."
     },
     {
       "source": "shotei-uke-gedan-s1.mp4",
       "label": "Shōtei uke (shōtei) — widok z boku 1",
-      "alt": "Shōtei uke (shōtei): widok z boku 1. Nagranie z dojo.",
-      "zone": "gedan"
+      "alt": "Shōtei uke (shōtei): widok z boku 1. Nagranie z dojo."
+    },
+    {
+      "source": "shotei-uke-jodan-f1.mp4",
+      "label": "Shōtei uke (shōtei) — widok z przodu 1",
+      "alt": "Shōtei uke (shōtei): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "shotei-uke-jodan-f2.mp4",
+      "label": "Shōtei uke (shōtei) — widok z przodu 2",
+      "alt": "Shōtei uke (shōtei): widok z przodu 2. Nagranie z dojo."
+    },
+    {
+      "source": "shotei-uke-jodan-s1.mp4",
+      "label": "Shōtei uke (shōtei) — widok z boku 1",
+      "alt": "Shōtei uke (shōtei): widok z boku 1. Nagranie z dojo."
+    },
+    {
+      "source": "shotei-uke-jodan-s2.mp4",
+      "label": "Shōtei uke (shōtei) — widok z boku 2",
+      "alt": "Shōtei uke (shōtei): widok z boku 2. Nagranie z dojo."
     }
   ],
   "knowledge": {

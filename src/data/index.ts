@@ -30,17 +30,25 @@ const mediaBaseUrl = siteJson.mediaBaseUrl.endsWith("/")
   ? siteJson.mediaBaseUrl
   : `${siteJson.mediaBaseUrl}/`;
 
-/** `source` w JSON-ie to nazwa pliku; klucze R2 i URL-e wynikają z konwencji. */
+/** `source` w JSON-ie to nazwa pliku; klucze R2 wynikają z konwencji `<id>/…`. */
 const stem = (source: string) => source.replace(/\.mp4$/i, "");
 
-const toMediaItems = (id: string, media: MediaSource[] = []): MediaItem[] =>
+/** `key` nadpisuje pełną ścieżkę obiektu w buckecie (np. po przeniesieniu do innej techniki). */
+const videoKey = (id: string, item: MediaSource) =>
+  item.key ?? `${id}/video/${stem(item.source)}.mp4`;
+
+const posterKey = (id: string, item: MediaSource) =>
+  item.key
+    ? item.key.replace("/video/", "/poster/").replace(/\.mp4$/i, ".jpg")
+    : `${id}/poster/${stem(item.source)}.jpg`;
+
+export const toMediaItems = (id: string, media: MediaSource[] = []): MediaItem[] =>
   media.map((item) => ({
     type: "video" as const,
-    src: `${mediaBaseUrl}${id}/video/${stem(item.source)}.mp4`,
-    poster: `${mediaBaseUrl}${id}/poster/${stem(item.source)}.jpg`,
+    src: `${mediaBaseUrl}${videoKey(id, item)}`,
+    poster: `${mediaBaseUrl}${posterKey(id, item)}`,
     label: item.label,
     alt: item.alt,
-    ...(item.zone ? { zone: item.zone } : {}),
     ...(item.caption ? { caption: item.caption } : {}),
   }));
 

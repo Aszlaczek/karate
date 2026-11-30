@@ -43,15 +43,14 @@ export interface TechniqueKnowledge {
 /** Typ materiału w galerii — rozróżnia filmy i zdjęcia w UI. */
 export type MediaKind = "video" | "image";
 
-/** Strefa ciała rozpoznana z nazwy pliku; brak oznaczenia oznacza brak pola. */
-export type MediaZone = "jodan" | "chudan" | "gedan";
-
 /** Wpis w JSON-ie: tylko nazwa pliku i opis, bez adresów URL. */
 export interface MediaSource {
+  /** Nazwa pliku wideo w buckecie (bez ścieżki), np. `fudo-dachi-f1.mp4`. */
   source: string;
+  /** Opcjonalny pełny klucz obiektu w R2 (`<folder>/video/<nazwa>.mp4`), gdy plik leży w innej technice. */
+  key?: string;
   label: string;
   alt: string;
-  zone?: MediaZone;
   caption?: string;
 }
 
@@ -59,8 +58,6 @@ export interface MediaItem {
   type: MediaKind;
   /** Ścieżka od "/" w public/ lub pełny adres URL. */
   src: string;
-  /** Opcjonalna strefa: jōdan, chūdan albo gedan. */
-  zone?: MediaZone;
   /** Krótka etykieta miniaturki (nie jest opisem dla czytnika ekranu). */
   label: string;
   /** Miniatura filmu — dzięki niej galeria nie ładuje kilku filmów naraz. */
