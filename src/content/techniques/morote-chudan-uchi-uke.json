@@ -5,11 +5,7 @@
   "reading": "morote czudan uczi-uke",
   "category": "Bloki",
   "description": "Wzmocniony blok środkowy: jedna ręka blokuje, druga podpiera od wewnątrz.",
-  "tags": [
-    "Morote",
-    "Chūdan",
-    "Uchi-uke"
-  ],
+  "tags": ["Morote", "Chūdan", "Uchi-uke"],
   "focus": "Podparcie ręką pomocniczą",
   "aliases": [
     "Morote chūdan uchi-uke",
@@ -17,7 +13,18 @@
     "Morote chudan uchi uke"
   ],
   "image": null,
-  "media": [],
+  "media": [
+    {
+      "source": "seiken-morote-uchi-uke-f1.mp4",
+      "label": "Seiken chūdan uchi-uke (morote) — widok z przodu 1",
+      "alt": "Seiken chūdan uchi-uke (morote): widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "seiken-morote-uchi-uke-s1.mp4",
+      "label": "Seiken chūdan uchi-uke (morote) — widok z boku 1",
+      "alt": "Seiken chūdan uchi-uke (morote): widok z boku 1. Nagranie z dojo."
+    }
+  ],
   "knowledge": {
     "translation": "Wzmocniony obiema rękami blok środkowy od wewnątrz.",
     "sections": [

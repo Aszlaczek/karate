@@ -5,37 +5,34 @@
   "reading": "nihon nukite",
   "category": "Uderzenia",
   "description": "Dźgnięcie dwoma palcami (wskazującym i środkowym) w oczy — „Me tsuki”. Uderzenie na wprost.",
-  "tags": [
-    "Nukite",
-    "Nihon",
-    "Me tsuki"
-  ],
+  "tags": ["Nukite", "Nihon", "Me tsuki"],
   "focus": "Prostota toru i napięcie palców",
-  "aliases": [
-    "Nihon nukite",
-    "Nihon nukite (Me tsuki)"
-  ],
+  "aliases": ["Nihon nukite", "Nihon nukite (Me tsuki)"],
   "image": null,
   "media": [
     {
       "source": "nihon-nukite-f1.mp4",
       "label": "Nihon nukite — widok z przodu 1",
-      "alt": "Nihon nukite: widok z przodu 1. Nagranie z dojo."
+      "alt": "Nihon nukite: widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
     },
     {
       "source": "nihon-nukite-f2.mp4",
       "label": "Nihon nukite — widok z przodu 2",
-      "alt": "Nihon nukite: widok z przodu 2. Nagranie z dojo."
+      "alt": "Nihon nukite: widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
     },
     {
       "source": "nihon-nukite-s1.mp4",
       "label": "Nihon nukite — widok z boku 1",
-      "alt": "Nihon nukite: widok z boku 1. Nagranie z dojo."
+      "alt": "Nihon nukite: widok z boku 1. Nagranie z dojo.",
+      "zone": "jodan"
     },
     {
       "source": "nihon-nukite-s2.mp4",
       "label": "Nihon nukite — widok z boku 2",
-      "alt": "Nihon nukite: widok z boku 2. Nagranie z dojo."
+      "alt": "Nihon nukite: widok z boku 2. Nagranie z dojo.",
+      "zone": "jodan"
     }
   ],
   "knowledge": {

@@ -5,21 +5,20 @@
   "reading": "kake-wake uke",
   "category": "Bloki",
   "description": "Blok rozdzielający: skrzyżowane przedramiona rozchodzą się na boki, odpychając atak.",
-  "tags": [
-    "Kake-wake",
-    "Uke"
-  ],
+  "tags": ["Kake-wake", "Uke"],
   "focus": "Moment rozdzielenia",
-  "aliases": [
-    "Kake-wake uke",
-    "Kake wake uke"
-  ],
+  "aliases": ["Kake-wake uke", "Kake wake uke"],
   "image": null,
   "media": [
     {
       "source": "kake-wake-uke-f1.mp4",
       "label": "Kake-wake uke — widok z przodu 1",
       "alt": "Kake-wake uke: widok z przodu 1. Nagranie z dojo."
+    },
+    {
+      "source": "kake-wake-uke-f2.mp4",
+      "label": "Kake-wake uke — widok z przodu 2",
+      "alt": "Kake-wake uke: widok z przodu 2. Nagranie z dojo."
     }
   ],
   "knowledge": {

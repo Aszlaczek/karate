@@ -5,11 +5,7 @@
   "reading": "szuto mae gedan-barai",
   "category": "Bloki",
   "description": "Zamiatanie krawędzią dłoni przed ciałem w strefie dolnej.",
-  "tags": [
-    "Shūto",
-    "Mae",
-    "Gedan-barai"
-  ],
+  "tags": ["Shūto", "Mae", "Gedan-barai"],
   "focus": "Tor przed ciałem",
   "aliases": [
     "Shūto mae gedan-barai",
@@ -19,19 +15,28 @@
   "image": null,
   "media": [
     {
+      "source": "shuto-mae-gedn-barai-f1.mp4",
+      "label": "Shūto uchi-komi — widok z przodu 1",
+      "alt": "Shūto uchi-komi: widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
+    },
+    {
       "source": "shuto-mae-gedan-barai-f2.mp4",
       "label": "Shūto mae gedan-barai — widok z przodu 2",
-      "alt": "Shūto mae gedan-barai: widok z przodu 2. Nagranie z dojo."
+      "alt": "Shūto mae gedan-barai: widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "shuto-mae-gedan-barai-s1.mp4",
       "label": "Shūto mae gedan-barai — widok z boku 1",
-      "alt": "Shūto mae gedan-barai: widok z boku 1. Nagranie z dojo."
+      "alt": "Shūto mae gedan-barai: widok z boku 1. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "shuto-mae-gedan-barai-s2.mp4",
       "label": "Shūto mae gedan-barai — widok z boku 2",
-      "alt": "Shūto mae gedan-barai: widok z boku 2. Nagranie z dojo."
+      "alt": "Shūto mae gedan-barai: widok z boku 2. Nagranie z dojo.",
+      "zone": "gedan"
     }
   ],
   "knowledge": {

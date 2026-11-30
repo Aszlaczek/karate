@@ -5,11 +5,7 @@
   "reading": "sejken czudan uczi-uke",
   "category": "Bloki",
   "description": "Blok od wewnątrz na zewnątrz w strefie środkowej, wykonywany przedramieniem.",
-  "tags": [
-    "Seiken",
-    "Chūdan",
-    "Uchi-uke"
-  ],
+  "tags": ["Seiken", "Chūdan", "Uchi-uke"],
   "focus": "Pozycja łokcia",
   "aliases": [
     "Uchi-uke",
@@ -20,11 +16,6 @@
   "image": null,
   "media": [
     {
-      "source": "seiken-morote-uchi-uke-f1.mp4",
-      "label": "Seiken chūdan uchi-uke (morote) — widok z przodu 1",
-      "alt": "Seiken chūdan uchi-uke (morote): widok z przodu 1. Nagranie z dojo."
-    },
-    {
       "source": "seiken-uchi-uke-chudan-f1.mp4",
       "label": "Seiken chūdan uchi-uke (uchi) — widok z przodu 1",
       "alt": "Seiken chūdan uchi-uke (uchi): widok z przodu 1. Nagranie z dojo."
@@ -33,11 +24,6 @@
       "source": "seiken-uchi-uke-chudan-f2.mp4",
       "label": "Seiken chūdan uchi-uke (uchi) — widok z przodu 2",
       "alt": "Seiken chūdan uchi-uke (uchi): widok z przodu 2. Nagranie z dojo."
-    },
-    {
-      "source": "seiken-morote-uchi-uke-s1.mp4",
-      "label": "Seiken chūdan uchi-uke (morote) — widok z boku 1",
-      "alt": "Seiken chūdan uchi-uke (morote): widok z boku 1. Nagranie z dojo."
     },
     {
       "source": "seiken-uchi-uke-chudan-s1.mp4",

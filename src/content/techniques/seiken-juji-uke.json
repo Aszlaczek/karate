@@ -5,28 +5,22 @@
   "reading": "sejken dzudzi-uke",
   "category": "Bloki",
   "description": "Blok skrzyżowanymi przedramionami w strefie jōdan lub gedan.",
-  "tags": [
-    "Seiken",
-    "Jūji",
-    "Uke"
-  ],
+  "tags": ["Seiken", "Jūji", "Uke"],
   "focus": "Moment skrzyżowania",
-  "aliases": [
-    "Seiken jūji-uke",
-    "Seiken juji-uke",
-    "Seiken juji uke"
-  ],
+  "aliases": ["Seiken jūji-uke", "Seiken juji-uke", "Seiken juji uke"],
   "image": null,
   "media": [
     {
       "source": "seiken-juji-uke-gedan-f1.mp4",
       "label": "Seiken jūji-uke (jūji) — widok z przodu 1",
-      "alt": "Seiken jūji-uke (jūji): widok z przodu 1. Nagranie z dojo."
+      "alt": "Seiken jūji-uke (jūji): widok z przodu 1. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "seiken-juji-uke-gedan-f2.mp4",
       "label": "Seiken jūji-uke (jūji) — widok z przodu 2",
-      "alt": "Seiken jūji-uke (jūji): widok z przodu 2. Nagranie z dojo."
+      "alt": "Seiken jūji-uke (jūji): widok z przodu 2. Nagranie z dojo.",
+      "zone": "gedan"
     },
     {
       "source": "seiken-juji-uke-gedan-s1.mp4",

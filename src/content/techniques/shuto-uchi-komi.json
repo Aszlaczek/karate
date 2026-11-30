@@ -5,24 +5,11 @@
   "reading": "szuto uczi-komi",
   "category": "Uderzenia",
   "description": "Wbijające uderzenie krawędzią dłoni, zazwyczaj w szyję lub bark.",
-  "tags": [
-    "Shūto",
-    "Uchi-komi"
-  ],
+  "tags": ["Shūto", "Uchi-komi"],
   "focus": "Wbicie z przeniesieniem ciężaru",
-  "aliases": [
-    "Shuto",
-    "Shūto uchi-komi",
-    "Shuto uchi-komi",
-    "Shuto uchi komi"
-  ],
+  "aliases": ["Shuto", "Shūto uchi-komi", "Shuto uchi-komi", "Shuto uchi komi"],
   "image": null,
   "media": [
-    {
-      "source": "shuto-mae-gedn-barai-f1.mp4",
-      "label": "Shūto uchi-komi — widok z przodu 1",
-      "alt": "Shūto uchi-komi: widok z przodu 1. Nagranie z dojo."
-    },
     {
       "source": "shuto-uchi-komi-f1.mp4",
       "label": "Shūto uchi-komi (uchi) — widok z przodu 1",
