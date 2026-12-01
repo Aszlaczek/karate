@@ -67,7 +67,7 @@
 .tech-grid {
   display: grid;
   gap: 22px;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .tech-card {
@@ -88,8 +88,17 @@
 }
 
 .tech-image {
-  background: var(--ink);
+  --cut: 12px;
+  --seam: 2px;
+  background: var(--red);
   border: 0;
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--cut)) 0,
+    100% 50%,
+    calc(100% - var(--cut)) 100%,
+    0 100%
+  );
   cursor: pointer;
   display: block;
   height: 100%;
@@ -101,9 +110,21 @@
 }
 
 .tech-image::after {
-  background: linear-gradient(0deg, rgba(23, 25, 22, 0.55), transparent 50%);
+  background: linear-gradient(
+    0deg,
+    color-mix(in srgb, var(--ink) 55%, transparent),
+    transparent 50%
+  );
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--cut)) 0,
+    100% 50%,
+    calc(100% - var(--cut)) 100%,
+    0 100%
+  );
+
   content: "";
-  inset: 0;
+  inset: var(--seam);
   pointer-events: none;
   position: absolute;
   z-index: 1;
@@ -124,6 +145,10 @@
 }
 
 /* Placeholder bez zdjęcia — jak w słowniku: kanji + wymowa. */
+.tech-image > .technique-visual-placeholder {
+  background: var(--ink);
+}
+
 .technique-visual-placeholder {
   align-items: center;
   display: flex;
@@ -149,10 +174,17 @@
 }
 
 .tech-image > .technique-media-frame {
-  height: 100%;
-  inset: 0;
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--cut)) 0,
+    100% 50%,
+    calc(100% - var(--cut)) 100%,
+    0 100%
+  );
+  height: auto;
+  inset: var(--seam);
   position: absolute;
-  width: 100%;
+  width: auto;
 }
 
 .tech-image > span:not(.technique-media-frame) {
@@ -207,7 +239,7 @@
 }
 
 .tech-body {
-  padding: 25px;
+  padding: clamp(18px, 1.8vw, 25px);
 }
 
 .japanese {
@@ -409,7 +441,7 @@
 
 @media (max-width: 1099px) {
   .tech-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .tech-filters {
@@ -428,7 +460,53 @@
   }
 
   .tech-image {
-    height: 210px;
+    aspect-ratio: 4 / 5;
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(100% - var(--cut)),
+      50% 100%,
+      0 calc(100% - var(--cut))
+    );
+    height: auto;
+    width: 100%;
+  }
+
+  .tech-image::after {
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(100% - var(--cut)),
+      50% 100%,
+      0 calc(100% - var(--cut))
+    );
+  }
+
+  .tech-image > .technique-media-frame {
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(100% - var(--cut)),
+      50% 100%,
+      0 calc(100% - var(--cut))
+    );
+  }
+
+  .tech-image > span:not(.technique-media-frame) {
+    font-size: 10px;
+    padding: 9px 13px;
+  }
+
+  .tech-image > small {
+    font-size: 13px;
+  }
+
+  .tech-image > b {
+    font-size: 11px;
+  }
+
+  .tech-body {
+    padding: clamp(18px, 4vw, 24px);
   }
 }
 

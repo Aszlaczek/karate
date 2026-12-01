@@ -1,3 +1,6 @@
 - source_plan: `agents/docks/plan-atlas-techniki-pionowy-kadr.md`
   summary: Tokenize hardcoded `#fff` media-frame backgrounds (`.technique-photo-frame`, `.glossary-image`) to `var(--white)`.
   evidence: Quick review found non-token `#fff`; pre-existing, not introduced by this change; `#fff` ≠ `--white` (`#fffdf8`) so a swap would render `#fff`→`#fffdf8` and also touch `/slownik`, outside this change's scope. Note `--white` is itself off-pure-white; choosing it changes rendering.
+- source_plan: `agents/docks/plan-atlas-responsywne-kafelki-sciecie.md`
+  summary: Verify `.media-card-play` is not clipped/obscured by `clip-path` slant + `--cut`/`--seam` on `.technique-media-frame`/`.technique-photo-frame`/`.tech-image` and `.glossary-image.media-card-thumb` + inner `> img`.
+  evidence: Quick review found `clip-path` clips descendants and insets (14px/44px vs `--cut` 12px/`--seam` 2px; `.glossary-card .media-card-play` 10px) + slanted edge may clip icon; `.media-card-play` restored to render; not pixel-verifiable here; would settle it: browser visual check at 1440/390 for film cards + atlas stance; likely fix = re-parent `.media-card-play` outside clipped layer (JSX) + inset, outside this CSS-only scope.
