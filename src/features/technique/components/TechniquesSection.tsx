@@ -47,9 +47,9 @@ const TechniquesSection = ({
         showLevelFilter={showLevelFilter}
       />
       <div className="tech-grid">
-        {items.map((item, index) => {
+        {items.map((item) => {
           if (item.kind === "technique") {
-            return <TechniqueCard key={item.technique.id} technique={item.technique} index={index} />;
+            return <TechniqueCard key={item.technique.id} technique={item.technique} />;
           }
           const lookup = getGlossaryEntry(item.entry.id);
           return (

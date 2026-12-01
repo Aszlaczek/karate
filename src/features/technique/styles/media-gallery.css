@@ -210,26 +210,6 @@
   object-position: center;
 }
 
-.media-card-play {
-  align-items: center;
-  background: var(--red);
-  border-radius: 50%;
-  bottom: 44px;
-  color: #fff;
-  display: flex;
-  height: 34px;
-  justify-content: center;
-  position: absolute;
-  right: 14px;
-  width: 34px;
-  z-index: 3;
-}
-
-.glossary-card .media-card-play {
-  bottom: 10px;
-  right: 10px;
-}
-
 @media (max-width: 700px) {
   .media-gallery-frame {
     max-height: none;

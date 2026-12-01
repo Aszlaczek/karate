@@ -1,4 +1,3 @@
-import Icon from "@/components/ui/Icon";
 import { resolveMediaSrc } from "@/features/technique/components/media";
 
 interface CardThumbnailProps {
@@ -6,16 +5,14 @@ interface CardThumbnailProps {
   alt: string;
   className: string;
   imageClassName?: string;
-  firstIsVideo?: boolean;
 }
 
-/** Statyczna miniatura kafelka: obraz z katalogu mediów i opcjonalna oznaka filmu. */
+/** Statyczna miniatura kafelka: obraz z katalogu mediów. */
 export default function CardThumbnail({
   src,
   alt,
   className,
   imageClassName = "",
-  firstIsVideo = false,
 }: CardThumbnailProps) {
   return (
     <span className={className}>
@@ -26,11 +23,6 @@ export default function CardThumbnail({
         loading="lazy"
         decoding="async"
       />
-      {firstIsVideo && (
-        <span className="media-card-play" aria-hidden="true">
-          <Icon name="play" size={18} />
-        </span>
-      )}
     </span>
   );
 }

@@ -1,6 +1,6 @@
 import { useModals } from "@/store/modalStore";
 import { getLevelsForTechnique } from "@/data";
-import { getMediaThumbnail, isFirstMediaVideo } from "./media";
+import { getMediaThumbnail } from "./media";
 import { ZONE_LABELS } from "@/data/zones";
 import TechniqueIllustration from "./TechniqueIllustration";
 import CardThumbnail from "@/features/shared/components/CardThumbnail";
@@ -8,13 +8,11 @@ import Icon from "@/components/ui/Icon";
 
 interface TechniqueCardProps {
   technique: import("@/data/types").Technique;
-  index: number;
 }
 
-export default function TechniqueCard({ technique, index }: TechniqueCardProps) {
+export default function TechniqueCard({ technique }: TechniqueCardProps) {
   const { openTechnique } = useModals();
   const thumbnail = technique.image ?? getMediaThumbnail(technique.media);
-  const firstIsVideo = isFirstMediaVideo(technique.media);
 
   return (
     <article className="tech-card" onClick={() => openTechnique(technique)}>
@@ -29,13 +27,11 @@ export default function TechniqueCard({ technique, index }: TechniqueCardProps) 
             alt=""
             className="technique-media-frame technique-photo-frame media-card-thumb"
             imageClassName="technique-media"
-            firstIsVideo={firstIsVideo}
           />
         ) : (
           <TechniqueIllustration technique={technique} />
         )}
         <span>{technique.category}</span>
-        <small>{String(index + 1).padStart(2, "0")}</small>
         <b>
           Poznaj technikę <Icon name="arrow" size={16} />
         </b>
@@ -55,7 +51,9 @@ export default function TechniqueCard({ technique, index }: TechniqueCardProps) 
         {technique.zones.length > 0 && (
           <div className="tech-zones" aria-label="Poziomy techniki">
             {technique.zones.map((zone) => (
-              <span key={zone} className={`tech-zone tech-zone-${zone}`}>{ZONE_LABELS[zone]}</span>
+              <span key={zone} className={`tech-zone tech-zone-${zone}`}>
+                {ZONE_LABELS[zone]}
+              </span>
             ))}
           </div>
         )}

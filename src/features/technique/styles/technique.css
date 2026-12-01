@@ -88,17 +88,9 @@
 }
 
 .tech-image {
-  --cut: 12px;
   --seam: 2px;
   background: var(--red);
   border: 0;
-  clip-path: polygon(
-    0 0,
-    calc(100% - var(--cut)) 0,
-    100% 50%,
-    calc(100% - var(--cut)) 100%,
-    0 100%
-  );
   cursor: pointer;
   display: block;
   height: 100%;
@@ -114,13 +106,6 @@
     0deg,
     color-mix(in srgb, var(--ink) 55%, transparent),
     transparent 50%
-  );
-  clip-path: polygon(
-    0 0,
-    calc(100% - var(--cut)) 0,
-    100% 50%,
-    calc(100% - var(--cut)) 100%,
-    0 100%
   );
 
   content: "";
@@ -174,13 +159,6 @@
 }
 
 .tech-image > .technique-media-frame {
-  clip-path: polygon(
-    0 0,
-    calc(100% - var(--cut)) 0,
-    100% 50%,
-    calc(100% - var(--cut)) 100%,
-    0 100%
-  );
   height: auto;
   inset: var(--seam);
   position: absolute;
@@ -198,16 +176,6 @@
   position: absolute;
   text-transform: uppercase;
   top: 0;
-  z-index: 2;
-}
-
-.tech-image > small {
-  bottom: 13px;
-  color: white;
-  font-family: var(--serif);
-  font-size: 12px;
-  position: absolute;
-  right: 15px;
   z-index: 2;
 }
 
@@ -460,36 +428,9 @@
   }
 
   .tech-image {
-    aspect-ratio: 4 / 5;
-    clip-path: polygon(
-      0 0,
-      100% 0,
-      100% calc(100% - var(--cut)),
-      50% 100%,
-      0 calc(100% - var(--cut))
-    );
+    aspect-ratio: 16 / 10;
     height: auto;
     width: 100%;
-  }
-
-  .tech-image::after {
-    clip-path: polygon(
-      0 0,
-      100% 0,
-      100% calc(100% - var(--cut)),
-      50% 100%,
-      0 calc(100% - var(--cut))
-    );
-  }
-
-  .tech-image > .technique-media-frame {
-    clip-path: polygon(
-      0 0,
-      100% 0,
-      100% calc(100% - var(--cut)),
-      50% 100%,
-      0 calc(100% - var(--cut))
-    );
   }
 
   .tech-image > span:not(.technique-media-frame) {
@@ -497,16 +438,23 @@
     padding: 9px 13px;
   }
 
-  .tech-image > small {
-    font-size: 13px;
-  }
-
   .tech-image > b {
     font-size: 11px;
   }
 
   .tech-body {
-    padding: clamp(18px, 4vw, 24px);
+    padding: 14px 16px 16px;
+  }
+
+  /* Karta mniejsza niż ekran: widać, że niżej jest kolejna karta. */
+  .tech-body > p {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    display: -webkit-box;
+    line-clamp: 3;
+    margin: 14px 0;
+    min-height: 0;
+    overflow: hidden;
   }
 }
 

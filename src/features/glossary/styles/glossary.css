@@ -257,7 +257,6 @@
 
 /* Karta słownika w atlasie (`.tech-grid`): ten sam podział 1/3 media + 2/3 treść. */
 .tech-grid .glossary-card {
-  --cut: 12px;
   --seam: 2px;
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -276,16 +275,11 @@
   width: 100%;
 }
 
-/* Ukośne ścięcie + czerwona linia tylko przy rzeczywistym medium (zdjęcie). */
+/* Prosty prostokąt + czerwona linia 2px tylko przy rzeczywistym medium (zdjęcie). */
 .tech-grid .glossary-card > .glossary-image.media-card-thumb {
   background: var(--red);
-  clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% 50%, calc(100% - var(--cut)) 100%, 0 100%);
   padding: var(--seam);
   position: relative;
-}
-
-.tech-grid .glossary-card > .glossary-image.media-card-thumb > img {
-  clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% 50%, calc(100% - var(--cut)) 100%, 0 100%);
 }
 
 .tech-grid .glossary-card > .glossary-body {
@@ -369,26 +363,29 @@
 
 @media (max-width: 699px) {
   .tech-grid .glossary-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .tech-grid .glossary-card > .glossary-image {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 16 / 10;
     border-radius: 6px 6px 0 0;
+    grid-column: 1;
     height: auto;
     width: 100%;
   }
 
-  .tech-grid .glossary-card > .glossary-image.media-card-thumb {
-    clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut)), 50% 100%, 0 calc(100% - var(--cut)));
-  }
-
-  .tech-grid .glossary-card > .glossary-image.media-card-thumb > img {
-    clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut)), 50% 100%, 0 calc(100% - var(--cut)));
-  }
-
   .tech-grid .glossary-card > .glossary-body {
-    padding: clamp(18px, 4vw, 24px);
+    grid-column: 1;
+    padding: 14px 16px 16px;
+  }
+
+  /* Karta mniejsza niż ekran: widać, że niżej jest kolejna karta. */
+  .tech-grid .glossary-card .glossary-summary {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    display: -webkit-box;
+    line-clamp: 3;
+    overflow: hidden;
   }
 
   .tech-grid .glossary-card .glossary-reading {

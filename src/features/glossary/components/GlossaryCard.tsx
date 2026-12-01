@@ -18,7 +18,6 @@ export default function GlossaryCard({
   const zone = zoneForEntry(entry.id);
   const isInteractive = !isStatic && typeof onClick === "function";
   const thumbnail = entry.image ?? getMediaThumbnail(entry.media);
-  const hasVideo = entry.media.length > 0;
 
   return (
     <Card
@@ -32,7 +31,6 @@ export default function GlossaryCard({
           src={thumbnail}
           alt={entry.term}
           className="glossary-image media-card-thumb"
-          firstIsVideo={hasVideo}
         />
       ) : zone ? (
         <span className="glossary-image diagram">

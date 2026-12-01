@@ -9,7 +9,7 @@ const noImageCategory = glossary.find((item) => item.id === "trening-komendy")!;
 const entry = (id: string) => category.entries.find((item) => item.id === id)!;
 
 describe("filmy i zdjęcia postaw", () => {
-  it("kafelek postawy z filmem pokazuje lokalne zdjęcie i znacznik filmu", () => {
+  it("kafelek postawy z filmem pokazuje lokalne zdjęcie", () => {
     const { container } = render(<GlossaryCard entry={entry("fudo")} static />);
     const img = container.querySelector(".glossary-image img");
 
@@ -18,7 +18,6 @@ describe("filmy i zdjęcia postaw", () => {
       "/images/glossary/stances/Fudo-Dachi.svg",
     );
     expect(img?.getAttribute("alt")).toBe("Fudo dachi");
-    expect(container.querySelector(".media-card-play")).not.toBeNull();
   });
 
   it("kafelek opakowuje treść w .glossary-body", () => {
