@@ -21,6 +21,12 @@ describe("filmy i zdjęcia postaw", () => {
     expect(container.querySelector(".media-card-play")).not.toBeNull();
   });
 
+  it("kafelek opakowuje treść w .glossary-body", () => {
+    const { container } = render(<GlossaryCard entry={entry("fudo")} static />);
+
+    expect(container.querySelector(".glossary-body")).not.toBeNull();
+  });
+
   it("postawa z filmem otwiera galerię ze zdjęciem jako pierwszym slajdem", () => {
     const { container } = render(
       <GlossaryEntryModal

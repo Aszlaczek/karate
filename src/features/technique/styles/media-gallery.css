@@ -203,6 +203,13 @@
   object-fit: contain;
 }
 
+/* Karty atlasu (.tech-card, .tech-grid .glossary-card): kadr cover; poza atlasem contain. */
+.tech-card .media-card-thumb > img,
+.tech-grid .glossary-card .media-card-thumb > img {
+  object-fit: cover;
+  object-position: center;
+}
+
 .media-card-play {
   align-items: center;
   background: var(--red);

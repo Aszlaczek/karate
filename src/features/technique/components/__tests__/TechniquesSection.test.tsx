@@ -23,6 +23,15 @@ describe("TechniquesSection", () => {
     ).not.toBeInTheDocument();
   });
 
+  it("karta techniki ma kolumnę mediów .tech-image i kolumnę treści .tech-body", () => {
+    const { container } = render(<TechniquesSection />);
+
+    const card = container.querySelector(".tech-card");
+    expect(card).not.toBeNull();
+    expect(card?.querySelector(".tech-image")).not.toBeNull();
+    expect(card?.querySelector(".tech-body")).not.toBeNull();
+  });
+
   it("filtruje atlas po kategorii", () => {
     render(<TechniquesSection />);
 

@@ -39,17 +39,19 @@ export default function GlossaryCard({
           <ZoneIllustration zone={zone} />
         </span>
       ) : null}
-      <span className="glossary-japanese">{entry.japanese}</span>
-      <span className="glossary-reading">
-        Wymowa: <strong>{entry.reading}</strong>
-      </span>
-      <strong className="glossary-term">{entry.term}</strong>
-      <span className="glossary-summary">{entry.description}</span>
-      {!isStatic && (
-        <span className="glossary-hint">
-          Zobacz hasło <Icon name="arrow" size={14} />
+      <span className="glossary-body">
+        <span className="glossary-japanese">{entry.japanese}</span>
+        <span className="glossary-reading">
+          Wymowa: <strong>{entry.reading}</strong>
         </span>
-      )}
+        <strong className="glossary-term">{entry.term}</strong>
+        <span className="glossary-summary">{entry.description}</span>
+        {!isStatic && (
+          <span className="glossary-hint">
+            Zobacz hasło <Icon name="arrow" size={14} />
+          </span>
+        )}
+      </span>
     </Card>
   );
 }
