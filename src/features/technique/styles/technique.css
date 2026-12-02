@@ -71,9 +71,10 @@
 }
 
 .tech-card {
+  --border: 6px;
   background: var(--white);
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: var(--border);
   cursor: pointer;
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -99,6 +100,7 @@
   position: relative;
   text-align: left;
   width: 100%;
+  border-radius: calc(var(--border) / 2) 0 0 calc(var(--border) / 2);
 }
 
 .tech-image::after {
@@ -112,12 +114,13 @@
   inset: var(--seam);
   pointer-events: none;
   position: absolute;
+  border-radius: calc(var(--border) / 2) 0 0 calc(var(--border) / 2);
   z-index: 1;
 }
 
 .tech-image .technique-photo-frame {
   background: #fff;
-  border-radius: 6px;
+  border-radius: calc(var(--border) / 2) 0 0 calc(var(--border) / 2);
   transition: 0.25s ease;
 }
 

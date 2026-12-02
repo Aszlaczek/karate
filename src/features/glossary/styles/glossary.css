@@ -99,9 +99,10 @@
 
 .glossary-card {
   --seam: 2px;
+  --border: 6px;
   background: var(--white);
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: var(--border);
   color: inherit;
   cursor: pointer;
   display: grid;
@@ -161,6 +162,7 @@
   object-position: center;
   padding: 12px;
   width: 100%;
+  border-radius: calc(var(--border) / 2) 0 0 calc(var(--border) / 2);
 }
 
 /* Prosty prostokąt + czerwona linia 2px tylko przy rzeczywistym medium (zdjęcie). */
