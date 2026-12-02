@@ -172,6 +172,7 @@
 
 .glossary-image.media-card-thumb > img {
   object-fit: contain;
+  background-color: white;
 }
 
 .glossary-image.diagram {

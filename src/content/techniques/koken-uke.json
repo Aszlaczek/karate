@@ -5,17 +5,23 @@
   "reading": "koken uke",
   "category": "Bloki",
   "description": "Blok nadgarstkiem (łukiem dłoni) w strefach jōdan, chūdan i gedan.",
-  "tags": [
-    "Kōken",
-    "Uke"
-  ],
+  "tags": ["Kōken", "Uke"],
   "focus": "Ułożenie nadgarstka",
-  "aliases": [
-    "Kōken uke",
-    "Koken uke"
-  ],
+  "aliases": ["Kōken uke", "Koken uke"],
   "image": null,
   "media": [
+    {
+      "source": "koken-uke-jodan-f1.mp4",
+      "label": "Kōken uke — widok z przodu 1",
+      "alt": "Kōken uke: widok z przodu 1. Nagranie z dojo.",
+      "zone": "jodan"
+    },
+    {
+      "source": "koken-uke-jodan-f2.mp4",
+      "label": "Kōken uke — widok z przodu 2",
+      "alt": "Kōken uke: widok z przodu 2. Nagranie z dojo.",
+      "zone": "jodan"
+    },
     {
       "source": "koken-uke-chudan-f1.mp4",
       "label": "Kōken uke — widok z przodu 1",
@@ -39,18 +45,6 @@
       "label": "Kōken uke — widok z przodu 2",
       "alt": "Kōken uke: widok z przodu 2. Nagranie z dojo.",
       "zone": "gedan"
-    },
-    {
-      "source": "koken-uke-jodan-f1.mp4",
-      "label": "Kōken uke — widok z przodu 1",
-      "alt": "Kōken uke: widok z przodu 1. Nagranie z dojo.",
-      "zone": "jodan"
-    },
-    {
-      "source": "koken-uke-jodan-f2.mp4",
-      "label": "Kōken uke — widok z przodu 2",
-      "alt": "Kōken uke: widok z przodu 2. Nagranie z dojo.",
-      "zone": "jodan"
     }
   ],
   "knowledge": {
