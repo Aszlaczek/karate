@@ -423,13 +423,13 @@
     grid-template-columns: 1fr;
   }
 
+  /* Telefon: ten sam układ poziomy, tylko kolumna obrazu 40%. */
   .tech-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: 40% minmax(0, 1fr);
   }
 
   .tech-image {
-    aspect-ratio: 16 / 10;
-    height: auto;
+    height: 100%;
     width: 100%;
   }
 
@@ -439,7 +439,7 @@
   }
 
   .tech-image > b {
-    font-size: 11px;
+    display: none;
   }
 
   .tech-body {

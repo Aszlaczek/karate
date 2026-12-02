@@ -98,17 +98,30 @@
 }
 
 .glossary-card {
-  background: var(--paper);
-  border: 1px solid rgba(23, 25, 22, 0.08);
+  --seam: 2px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 6px;
   color: inherit;
   cursor: pointer;
-  display: flex;
-  flex-direction: column;
+  display: grid;
   font: inherit;
-  padding: 26px;
+  grid-template-columns: 1fr 2fr;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
   text-align: left;
   transition: 0.25s ease;
   width: 100%;
+}
+
+/* Karta bez obrazu: jedna kolumna. */
+.glossary-card:not(:has(> .glossary-image)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.glossary-card:not(:has(> .glossary-image)) > .glossary-body {
+  grid-column: 1;
 }
 
 .glossary-card:hover {
@@ -122,7 +135,7 @@
 }
 
 .glossary-card.static:hover {
-  background: var(--paper);
+  background: var(--white);
   box-shadow: none;
   transform: none;
 }
@@ -131,18 +144,34 @@
   align-items: center;
   background: #fff;
   display: flex;
-  height: 140px;
+  grid-column: 1;
+  height: 100%;
   justify-content: center;
-  justify-self: center;
+  justify-self: stretch;
   overflow: hidden;
+  width: 100%;
 }
 
 .glossary-image img {
+  background: var(--paper);
   display: block;
   filter: grayscale(100%) contrast(1.05);
   height: 100%;
   object-fit: contain;
+  object-position: center;
+  padding: 12px;
   width: 100%;
+}
+
+/* Prosty prostokąt + czerwona linia 2px tylko przy rzeczywistym medium (zdjęcie). */
+.glossary-image.media-card-thumb {
+  background: var(--red);
+  padding: var(--seam);
+  position: relative;
+}
+
+.glossary-image.media-card-thumb > img {
+  object-fit: contain;
 }
 
 .glossary-image.diagram {
@@ -156,9 +185,11 @@
 
 .glossary-body {
   display: flex;
-  flex: 1;
   flex-direction: column;
+  flex: 1;
+  grid-column: 2;
   min-width: 0;
+  padding: clamp(18px, 1.8vw, 25px);
 }
 
 .glossary-japanese {
@@ -255,64 +286,13 @@
   text-transform: uppercase;
 }
 
-/* Karta słownika w atlasie (`.tech-grid`): ten sam podział 1/3 media + 2/3 treść. */
-.tech-grid .glossary-card {
-  --seam: 2px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  min-width: 0;
-  overflow: hidden;
-  padding: 0;
-}
-
-.tech-grid .glossary-card > .glossary-image {
-  border-radius: 6px 0 0 6px;
-  grid-column: 1;
-  height: 100%;
-  justify-self: stretch;
-  width: 100%;
-}
-
-/* Prosty prostokąt + czerwona linia 2px tylko przy rzeczywistym medium (zdjęcie). */
-.tech-grid .glossary-card > .glossary-image.media-card-thumb {
-  background: var(--red);
-  padding: var(--seam);
-  position: relative;
-}
-
-.tech-grid .glossary-card > .glossary-body {
-  grid-column: 2;
-  padding: clamp(18px, 1.8vw, 25px);
-}
-
-.tech-grid .glossary-card:hover {
-  box-shadow: 0 16px 34px color-mix(in srgb, var(--ink) 10%, transparent);
-}
-
-.tech-grid .glossary-card:not(:has(> .glossary-image)) {
-  grid-template-columns: 1fr;
-}
-
-.tech-grid .glossary-card:not(:has(> .glossary-image)) > .glossary-body {
-  grid-column: 1;
-}
-
-.tech-grid .glossary-card .glossary-image img {
-  object-fit: contain;
-  object-position: center;
-  padding: 12px;
-  background: var(--paper);
-}
-
-.tech-grid .glossary-card .glossary-image img,
-.tech-grid .glossary-card .glossary-image .zone-illustration {
+.glossary-card .glossary-image img,
+.glossary-card .glossary-image .zone-illustration {
   transition: 0.25s ease;
 }
 
-.tech-grid .glossary-card:hover .glossary-image img,
-.tech-grid .glossary-card:hover .glossary-image .zone-illustration {
+.glossary-card:hover .glossary-image img,
+.glossary-card:hover .glossary-image .zone-illustration {
   transform: scale(1.035);
 }
 
@@ -362,38 +342,39 @@
 }
 
 @media (max-width: 699px) {
-  .tech-grid .glossary-card {
-    grid-template-columns: minmax(0, 1fr);
+  /* Telefon: ten sam układ poziomy, tylko kolumna obrazu 40%. */
+  .glossary-card {
+    grid-template-columns: 40% minmax(0, 1fr);
   }
 
-  .tech-grid .glossary-card > .glossary-image {
-    aspect-ratio: 16 / 10;
-    border-radius: 6px 6px 0 0;
-    grid-column: 1;
-    height: auto;
-    width: 100%;
+  .glossary-image {
+    border-radius: 6px 0 0 6px;
+    height: 100%;
   }
 
-  .tech-grid .glossary-card > .glossary-body {
-    grid-column: 1;
+  .glossary-body {
     padding: 14px 16px 16px;
   }
 
+  .glossary-japanese {
+    font-size: 20px;
+  }
+
+  .glossary-reading {
+    font-size: 10px;
+  }
+
+  .glossary-hint {
+    font-size: 11px;
+  }
+
   /* Karta mniejsza niż ekran: widać, że niżej jest kolejna karta. */
-  .tech-grid .glossary-card .glossary-summary {
+  .glossary-summary {
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
     display: -webkit-box;
     line-clamp: 3;
     overflow: hidden;
-  }
-
-  .tech-grid .glossary-card .glossary-reading {
-    font-size: 10px;
-  }
-
-  .tech-grid .glossary-card .glossary-hint {
-    font-size: 11px;
   }
 }
 
