@@ -439,6 +439,10 @@
           },
           {
             "type": "technique",
+            "id": "sanchin-no-kata"
+          },
+          {
+            "type": "technique",
             "id": "ippon-kumite-4-7-kyu"
           }
         ]
@@ -616,10 +620,6 @@
           {
             "type": "technique",
             "id": "pinan-sono-san"
-          },
-          {
-            "type": "technique",
-            "id": "sanchin-no-kata"
           },
           {
             "type": "technique",
