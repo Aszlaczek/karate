@@ -2,6 +2,7 @@ import { Route, Routes } from "react-router";
 import { lazy, Suspense } from "react";
 import { useScrollManager } from "@/hooks/useScrollManager";
 import GlossaryPage from "@/pages/GlossaryPage";
+import AboutPage from "@/pages/AboutPage";
 import HomePage from "@/pages/HomePage";
 import LevelPage from "@/pages/LevelPage";
 import NotFoundPage from "@/pages/NotFoundPage";
@@ -23,6 +24,7 @@ const AppRoutes = () => {
       <Route path="/poradnik" element={<GuidesPage />} />
       <Route path="/ciekawostki" element={<TriviaPage />} />
       <Route path="/kontakt" element={<FeedbackPage />} />
+      <Route path="/o-nas" element={<AboutPage />} />
       <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </Suspense>

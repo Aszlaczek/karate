@@ -31,6 +31,7 @@ src/content/
   levels.json                # wymagania stopni — jedyne źródło poziomów
   glossary.json              # 8 kategorii i 68 haseł
   learning.json              # poradniki, historia, ciekawostki
+  about.json                 # O nas: kluby i osoby
   dojo-kun.json
   techniques/
     _order.json              # kolejność technik

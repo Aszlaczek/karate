@@ -1,0 +1,112 @@
+{
+  "locations": [
+    {
+      "id": "lidzbark",
+      "name": "Lidzbark Warmiński",
+      "venue": "Liceum Ogólnokształcące",
+      "address": "ul. Krasickiego 4",
+      "days": "poniedziałek i czwartek",
+      "time": "17:00"
+    },
+    {
+      "id": "bartoszyce",
+      "name": "Bartoszyce",
+      "venue": "Szkoła Podstawowa nr 3",
+      "address": "ul. Wajdy 18",
+      "days": "wtorek i piątek",
+      "time": "17:00"
+    },
+    {
+      "id": "sepopol",
+      "name": "Sępopol",
+      "venue": "ZSP w Sępopolu",
+      "address": "Al. Wojska Polskiego 8",
+      "days": "wtorek i piątek",
+      "time": "17:30"
+    },
+    {
+      "id": "korsze",
+      "name": "Korsze",
+      "venue": "Szkoła Podstawowa",
+      "address": null,
+      "days": "poniedziałek i środa",
+      "time": "17:00"
+    },
+    {
+      "id": "reszel",
+      "name": "Reszel",
+      "venue": "Szkoła Podstawowa nr 3",
+      "address": "ul. M. Konopnickiej 2",
+      "days": "poniedziałek i czwartek",
+      "time": "16:00 (grupa dzieci), 17:00 (grupa starsza)"
+    },
+    {
+      "id": "gorowo-ilaweckie",
+      "name": "Górowo Iławeckie",
+      "venue": "Szkoła Podstawowa",
+      "address": "ul. Sikorskiego 22",
+      "days": "poniedziałek i środa",
+      "time": "16:00"
+    },
+    {
+      "id": "bisztynek",
+      "name": "Bisztynek",
+      "venue": "Szkoła Podstawowa w Bisztynku",
+      "address": null,
+      "days": "poniedziałek i środa",
+      "time": "17:00"
+    }
+  ],
+  "locationSources": [
+    {
+      "title": "Bartoszycki Klub Kyokushin Karate — zapisy i harmonogram",
+      "url": "https://karate.bartoszyce.info.pl/zapisy"
+    }
+  ],
+  "people": [
+    {
+      "id": "adrian-wzorek",
+      "name": "Adrian Wzorek",
+      "role": "Pomysłodawca i Developer",
+      "rank": "1 DAN",
+      "belt": "Czarny pas od ponad 5 lat",
+      "description": "Od ponad 15 lat związany z karate Kyokushin. Wieloletni zawodnik, członek Kadry Narodowej. Wielokrotny medalista zawodów krajowych i międzynarodowych, w tym wicemistrz Polski Seniorów oraz Młodzieżowców. Swoje doświadczenie sportowe i wiedzę techniczną opiera na systematycznym doskonaleniu karate, ze szczególnym uwzględnieniem precyzji, poprawności i skuteczności wykonywanych technik.",
+      "club": "Lidzbarski Klub Karate UKS „Zdrowie”",
+      "image": "/images/about/adrian.jpg",
+      "imageAlt": "Adrian Wzorek"
+    },
+    {
+      "id": "oliwia-wziatek",
+      "name": "Oliwia Wziątek",
+      "role": "Demonstratorka technik",
+      "rank": "1 DAN",
+      "belt": "Czarny pas od ponad roku",
+      "description": "Instruktorka karate; zawodniczka i była członkini kadry narodowej.",
+      "club": "Sępopol",
+      "image": "/images/about/oliwia.jpg",
+      "imageAlt": "Oliwia Wziątek"
+    },
+    {
+      "id": "michalina-kowalewska",
+      "name": "Michalina Kowalewska",
+      "role": "Demonstratorka technik",
+      "rank": "1 DAN",
+      "belt": "Czarny pas od ponad roku",
+      "description": "Od 12 lat nieprzerwanie związana z sekcją karate w Sępopolu, w której rozpoczęła swoją przygodę ze sztukami walki. Aktywna zawodniczka specjalizująca się w dwóch konkurencjach – kata i kumite. Przez lata konsekwentnie rozwija swoje umiejętności, doskonaląc technikę, budując doświadczenie startowe oraz kształtując ducha sportowej rywalizacji.",
+      "club": "Sępopol",
+      "image": "/images/about/michalina.jpg",
+      "imageAlt": "Michalina Kowalewska"
+    },
+    {
+      "id": "renata-kwasniewska",
+      "name": "Renata Kwaśniewska",
+      "role": "Konsultantka ds. techniki",
+      "rank": "3 DAN",
+      "belt": "Czarny pas od ponad 3 lat",
+      "description": "Od 11 lat instruktor karate, samodzielnie prowadzący treningi w Reszlu oraz zajęcia w Sępopolu i Korszach. Dyplomowany trener II klasy w dyscyplinie karate. Posiada wykształcenie kierunkowe w zakresie edukacji i rehabilitacji osób z niepełnosprawnością intelektualną, autyzmem i zespołem Aspergera, które wykorzystuje w pracy z dziećmi ze specjalnymi potrzebami edukacyjnymi.",
+      "club": "Sępopol / Reszel",
+      "image": "/images/about/renata.jpg",
+      "imageAlt": "Renata Kwaśniewska"
+    }
+  ]
+}

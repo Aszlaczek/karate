@@ -41,6 +41,7 @@ const Header = () => {
         <Link className={location.pathname === "/poradnik" ? "active" : ""} aria-current={location.pathname === "/poradnik" ? "page" : undefined} to="/poradnik">Poradnik</Link>
         <Link className={location.pathname === "/ciekawostki" ? "active" : ""} aria-current={location.pathname === "/ciekawostki" ? "page" : undefined} to="/ciekawostki">Ciekawostki</Link>
         <Link to="/#dojo-kun">Dojo-kun</Link>
+        <Link className={location.pathname === "/o-nas" ? "active" : ""} aria-current={location.pathname === "/o-nas" ? "page" : undefined} to="/o-nas">O nas</Link>
         <Link className="nav-cta" to="/#stopnie">Sprawdź wymagania <Icon name="arrow" size={17} /></Link>
       </nav>
       <Link className="header-cta" to="/#stopnie">Sprawdź wymagania <Icon name="arrow" size={17} /></Link>

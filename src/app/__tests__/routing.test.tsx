@@ -19,4 +19,19 @@ describe("routing", () => {
       expect(document.title).toContain("Wymagania 9 kyu");
     });
   });
+
+  it("renderuje stronę O nas", async () => {
+    render(
+      <MemoryRouter initialEntries={["/o-nas"]}>
+        <AppRoutes />
+      </MemoryRouter>,
+    );
+
+    expect(
+      screen.getByRole("heading", { level: 1, name: /O nas/i }),
+    ).toBeInTheDocument();
+    await waitFor(() => {
+      expect(document.title).toBe("O nas — kluby i ludzie | Kihon");
+    });
+  });
 });

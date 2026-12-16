@@ -13,4 +13,5 @@
 @import "./modal.css";
 @import "../features/glossary/styles/glossary.css";
 @import "../features/learning/styles/learning.css";
+@import "../features/about/styles/about.css";
 @import "../features/feedback/styles/feedback.css";
