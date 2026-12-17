@@ -240,12 +240,18 @@ footer .footer-ownership {
   }
 
   footer {
-    align-items: flex-start;
+    align-items: center;
     flex-direction: column;
     gap: 22px;
+    text-align: center;
   }
 
   footer .footer-copy {
+    align-items: center;
     gap: 10px;
+  }
+
+  .footer-links {
+    justify-content: center;
   }
 }

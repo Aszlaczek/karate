@@ -24,7 +24,8 @@ describe("O nas", () => {
 
     expect(screen.getAllByText("poniedziałek i czwartek")).toHaveLength(2);
     expect(screen.getAllByText("wtorek i piątek")).toHaveLength(2);
-    expect(screen.getAllByText("poniedziałek i środa")).toHaveLength(3);
+    expect(screen.getAllByText("poniedziałek i środa")).toHaveLength(2);
+    expect(screen.getByText("środa")).toBeInTheDocument();
     expect(screen.getByText("17:30")).toBeInTheDocument();
     expect(
       screen.getByText("16:00 (grupa dzieci), 17:00 (grupa starsza)"),
