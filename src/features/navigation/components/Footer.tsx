@@ -13,7 +13,7 @@ const Footer = () => (
       <p>
         Ucz się świadomie. Trenuj wytrwale. <strong>Osu.</strong>
       </p>
-      <p className="footer-ownership">© 2026 Adrian Wzorek.</p>
+      <p className="footer-ownership">© 2026 Adrian Wzorek</p>
     </div>
     <div className="footer-links">
       <Link to="/kontakt">Zgłoś pomysł lub poprawkę</Link>
