@@ -5,39 +5,11 @@
   "reading": "szuto kake dzodan uke",
   "category": "Bloki",
   "description": "Blok krawędzią dłoni w strefie górnej.",
-  "tags": [
-    "Shūto",
-    "Kake",
-    "Jōdan"
-  ],
+  "tags": ["Shūto", "Kake", "Jōdan"],
   "focus": "Chwyt hakowy",
-  "aliases": [
-    "Shūto kake jōdan uke",
-    "Shuto kake jodan uke"
-  ],
+  "aliases": ["Shūto kake jōdan uke", "Shuto kake jodan uke"],
   "image": null,
-  "media": [
-    {
-      "source": "shuto-juji-uke-jodan-f1.mp4",
-      "label": "Shūto jōdan uke (jūji) — widok z przodu 1",
-      "alt": "Shūto jōdan uke (jūji): widok z przodu 1. Nagranie z dojo."
-    },
-    {
-      "source": "shuto-juji-uke-jodan-f2.mp4",
-      "label": "Shūto jōdan uke (jūji) — widok z przodu 2",
-      "alt": "Shūto jōdan uke (jūji): widok z przodu 2. Nagranie z dojo."
-    },
-    {
-      "source": "shuto-juji-uke-jodan-s1.mp4",
-      "label": "Shūto jōdan uke (jūji) — widok z boku 1",
-      "alt": "Shūto jōdan uke (jūji): widok z boku 1. Nagranie z dojo."
-    },
-    {
-      "source": "shuto-juji-uke-jodan-s2.mp4",
-      "label": "Shūto jōdan uke (jūji) — widok z boku 2",
-      "alt": "Shūto jōdan uke (jūji): widok z boku 2. Nagranie z dojo."
-    }
-  ],
+  "media": [],
   "knowledge": {
     "translation": "Hakowy blok górny z otwartą dłonią.",
     "sections": [
