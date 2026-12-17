@@ -61,11 +61,14 @@ describe("O nas", () => {
     expect(screen.getAllByText("1 DAN")).toHaveLength(3);
     expect(screen.getByText("3 DAN")).toBeInTheDocument();
     expect(screen.getByText("Czarny pas od ponad 5 lat")).toBeInTheDocument();
-    expect(screen.getAllByText("Czarny pas od ponad 3 lat")).toHaveLength(3);
+    expect(screen.getAllByText("Czarny pas od ponad roku")).toHaveLength(2);
+    expect(screen.getByText("Czarny pas od ponad 8 lat")).toBeInTheDocument();
     expect(screen.getByAltText("Adrian Wzorek")).toBeInTheDocument();
 
     expect(screen.queryByRole("button")).not.toBeInTheDocument();
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
-    expect(screen.queryByText(/Poznaj|Zobacz hasło|Otwórz/i)).not.toBeInTheDocument();
+    expect(
+      screen.queryByText(/Poznaj|Zobacz hasło|Otwórz/i),
+    ).not.toBeInTheDocument();
   });
 });

@@ -12,7 +12,9 @@ describe("dane strony O nas", () => {
       "Górowo Iławeckie",
       "Bisztynek",
     ]);
-    expect(new Set(about.locations.map((location) => location.id)).size).toBe(7);
+    expect(new Set(about.locations.map((location) => location.id)).size).toBe(
+      7,
+    );
 
     for (const location of about.locations) {
       expect(location.venue).toBeTruthy();
@@ -35,7 +37,7 @@ describe("dane strony O nas", () => {
       expect(person.name).toBeTruthy();
       expect(person.role).toBeTruthy();
       expect(person.rank).toMatch(/^\d DAN$/);
-      expect(person.belt).toMatch(/^Czarny pas od ponad \d+ lat$/);
+      expect(person.belt).toMatch(/^Czarny pas od ponad (\d+ lat|roku)$/);
       expect(person.description).toBeTruthy();
       expect(person.image).toMatch(/^\/images\/about\/[a-z0-9-]+\.jpg$/);
       expect(person.imageAlt).toBeTruthy();

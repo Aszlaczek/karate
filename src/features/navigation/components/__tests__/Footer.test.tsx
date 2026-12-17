@@ -11,6 +11,6 @@ describe("stopka", () => {
       </MemoryRouter>,
     );
 
-    expect(screen.getByText("© 2026 Adrian Wzorek.")).toBeInTheDocument();
+    expect(screen.getByText("© 2026 Adrian Wzorek")).toBeInTheDocument();
   });
 });

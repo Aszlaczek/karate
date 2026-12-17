@@ -41,7 +41,6 @@ export default function AboutPage() {
           <h2 id="about-locations-title">
             Gdzie <em>trenujemy?</em>
           </h2>
-          {/* <p>Lidzbark Warmiński, Bartoszyce i pięć filii.</p> */}
         </header>
 
         <div className="about-location-grid">
