@@ -1,3 +1,4 @@
+import aboutJson from "../content/about.json";
 import dojoKunJson from "../content/dojo-kun.json";
 import glossaryJson from "../content/glossary.json";
 import learningJson from "../content/learning.json";
@@ -5,6 +6,7 @@ import levelsJson from "../content/levels.json";
 import siteJson from "../content/site.json";
 import order from "../content/techniques/_order.json";
 import type {
+  AboutContent,
   BeltId,
   ContentSource,
   DojoKunEntry,
@@ -133,6 +135,8 @@ export const glossary: GlossaryCategory[] = (
 }));
 
 export const dojoKun: DojoKunEntry[] = dojoKunJson as DojoKunEntry[];
+
+export const about: AboutContent = aboutJson as AboutContent;
 
 /** Treść może mieć `"sources": null` / brak listy — wystawiamy zawsze tablicę. */
 const withSources = <T extends { sources: ContentSource[] | null }>(

@@ -1,16 +1,11 @@
 {
   "id": "tettsui-komekami-uchi",
-  "name": "Tettsui komekami/ganmen-uchi",
+  "name": "Tettsui komekami / ganmen-uchi",
   "japanese": "鉄槌こめかみ打ち",
   "reading": "tecuj komekami/ganmen-uczi",
   "category": "Uderzenia",
   "description": "Uderzenie dolną krawędzią pięści w skroń (komekami/ganmen), po łuku z boku. Zapis na liście: „komi kame uchi”.",
-  "tags": [
-    "Tettsui",
-    "Komekami",
-    "Ganmen",
-    "Uchi"
-  ],
+  "tags": ["Tettsui", "Komekami", "Ganmen", "Uchi"],
   "focus": "Łukowy tor z boku",
   "aliases": [
     "Tettsui komekami-uchi",

@@ -5,6 +5,7 @@ interface CardThumbnailProps {
   alt: string;
   className: string;
   imageClassName?: string;
+  onError?: () => void;
 }
 
 /** Statyczna miniatura kafelka: obraz z katalogu mediów. */
@@ -13,6 +14,7 @@ export default function CardThumbnail({
   alt,
   className,
   imageClassName = "",
+  onError,
 }: CardThumbnailProps) {
   return (
     <span className={className}>
@@ -22,6 +24,7 @@ export default function CardThumbnail({
         alt={alt}
         loading="lazy"
         decoding="async"
+        onError={onError}
       />
     </span>
   );

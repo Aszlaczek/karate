@@ -169,3 +169,30 @@ export interface KnowledgeEntry {
   body: string;
   sources: ContentSource[];
 }
+
+export interface AboutLocation {
+  id: string;
+  name: string;
+  venue: string;
+  address: string | null;
+  days: string;
+  time: string;
+}
+
+export interface AboutPerson {
+  id: string;
+  name: string;
+  role: string;
+  rank: string;
+  belt: string;
+  description: string;
+  club: string;
+  image: string;
+  imageAlt: string;
+}
+
+export interface AboutContent {
+  locations: AboutLocation[];
+  locationSources: ContentSource[];
+  people: AboutPerson[];
+}
